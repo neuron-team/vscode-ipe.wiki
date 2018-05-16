@@ -1,4 +1,4 @@
-* [**Home**](https://github.com/lorenzo2897/vscode-ipe/wiki)
+* [**Project Overview**](https://github.com/lorenzo2897/vscode-ipe/wiki)
 * [**Installation Instructions**](https://github.com/lorenzo2897/vscode-ipe/wiki/Installation-Instructions)
 * **Design Lifecycle**
    * [Design Specification](https://github.com/lorenzo2897/vscode-ipe/wiki/Design-Specification)
@@ -13,7 +13,7 @@
 * **Social Responsibility**
    * [Report of Ethical Consequences](https://github.com/lorenzo2897/vscode-ipe/wiki/Report-of-Ethical-Consequences) 
    * [Sustainability Report](https://github.com/lorenzo2897/vscode-ipe/wiki/Sustainability-Report)
-* **Other Deliverables**
+* **Promotional Material**
    * [Leaflet](https://github.com/lorenzo2897/vscode-ipe/wiki/Leaflet)
    * [Hackbooth Poster](https://github.com/lorenzo2897/vscode-ipe/wiki/Hackbooth-Poster)
 * [**The Team**](https://github.com/lorenzo2897/vscode-ipe/wiki/The-Team)
