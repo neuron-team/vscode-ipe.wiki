@@ -1,1 +1,1 @@
-Welcome to the vscode-ipe wiki!
+Welcome to the vscode-ipe wiki! :muscle: 
