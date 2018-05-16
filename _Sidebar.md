@@ -1,15 +1,15 @@
-* [Home](https://github.com/lorenzo2897/vscode-ipe/wiki)
-* [The Team](https://github.com/lorenzo2897/vscode-ipe/wiki/The-Team)
+* [**Home**](https://github.com/lorenzo2897/vscode-ipe/wiki)
+* [**The Team**](https://github.com/lorenzo2897/vscode-ipe/wiki/The-Team)
 * **Design History**
-   * Project Timeline
+   * [Project Timeline](https://github.com/lorenzo2897/vscode-ipe/wiki/Project-Timeline)
    * [Version History](https://github.com/lorenzo2897/vscode-ipe/wiki/Version-History)
 * **Meetings**
-   * Team Meeting Minutes
-   * Summaries from Client Meetings
-   * Progress Reports for Supervisor
+   * [Team Meeting Minutes](https://github.com/lorenzo2897/vscode-ipe/wiki/Team-Meeting-Minutes)
+   * [Summaries from Client Meetings](https://github.com/lorenzo2897/vscode-ipe/wiki/Summaries-from-Client-Meetings)
+   * [Progress Reports for Supervisor](https://github.com/lorenzo2897/vscode-ipe/wiki/Progress-Reports-for-Supervisor)
 * **Social Responsibility**
-   * Report of Ethical Consequences 
-   * Sustainability Report
+   * [Report of Ethical Consequences](https://github.com/lorenzo2897/vscode-ipe/wiki/Report-of-Ethical-Consequences) 
+   * [Sustainability Report](https://github.com/lorenzo2897/vscode-ipe/wiki/Sustainability-Report)
 * **Other Deliverables**
    * [Leaflet](https://github.com/lorenzo2897/vscode-ipe/wiki/Leaflet)
    * [Hackbooth Poster](https://github.com/lorenzo2897/vscode-ipe/wiki/Hackbooth-Poster)
