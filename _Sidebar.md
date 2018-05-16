@@ -1,6 +1,9 @@
 * [**Home**](https://github.com/lorenzo2897/vscode-ipe/wiki)
-* [**The Team**](https://github.com/lorenzo2897/vscode-ipe/wiki/The-Team)
-* **Design History**
+* [**Installation Instructions**]()
+* **Design Lifecycle**
+   * [Design Specification]()
+   * [Design Approach]()
+   * [Customer Feedback]()
    * [Project Timeline](https://github.com/lorenzo2897/vscode-ipe/wiki/Project-Timeline)
    * [Version History](https://github.com/lorenzo2897/vscode-ipe/wiki/Version-History)
 * **Meetings**
@@ -13,3 +16,6 @@
 * **Other Deliverables**
    * [Leaflet](https://github.com/lorenzo2897/vscode-ipe/wiki/Leaflet)
    * [Hackbooth Poster](https://github.com/lorenzo2897/vscode-ipe/wiki/Hackbooth-Poster)
+* [**The Team**](https://github.com/lorenzo2897/vscode-ipe/wiki/The-Team)
+* **Licences**
+* **Acknowledgements**
