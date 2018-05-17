@@ -1,5 +1,6 @@
 * [**Project Overview**](https://github.com/lorenzo2897/vscode-ipe/wiki)
 * [**Installation Instructions**](https://github.com/lorenzo2897/vscode-ipe/wiki/Installation-Instructions)
+* [**Source Code**](https://github.com/lorenzo2897/vscode-ipe/wiki/Source-Code)
 * **Design Lifecycle**
    * [Design Specification](https://github.com/lorenzo2897/vscode-ipe/wiki/Design-Specification)
    * [Design Approach](https://github.com/lorenzo2897/vscode-ipe/wiki/Design-Approach)
