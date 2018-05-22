@@ -11,6 +11,7 @@ Role:
 
 Personal Portfolio:
 
+***
 
 ### Marco Lavalle
 
@@ -22,16 +23,20 @@ Role:
 
 Personal Portfolio:
 
+***
+
 ### Rajan Patel
 
 <img style="float:left;" src =https://upload.wikimedia.org/wikipedia/en/b/b1/Portrait_placeholder.png>
 <img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>
 
 
+
 Role:
 
 Personal Portfolio:
 
+***
 
 ### Louis Kueh
 
@@ -43,6 +48,7 @@ Role:
 
 Personal Portfolio:
 
+***
 
 ### Sze Lee
 
@@ -54,6 +60,7 @@ Role:
 
 Personal Portfolio:
 
+***
 
 ### Kavin Winson
 
@@ -65,6 +72,7 @@ Role:
 
 Personal Portfolio:
 
+***
 
 ### Luke Quinlan
 
@@ -75,4 +83,3 @@ Personal Portfolio:
 Role:
 
 Personal Portfolio:
-
