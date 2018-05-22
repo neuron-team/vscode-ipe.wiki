@@ -6,7 +6,7 @@
 <img style="float:left;" src =https://upload.wikimedia.org/wikipedia/en/b/b1/Portrait_placeholder.png>
 <img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>
 
-[![GitHub followers](https://img.shields.io/github/followers/RajanPatel97.svg?style=social&label=Follow)](https://github.com/RajanPatel97)
+[![GitHub followers](https://img.shields.io/github/followers/lorenzo2897.svg?style=social&label=Follow)](https://github.com/lorenzo2897)
 
 
 Role:
@@ -21,7 +21,7 @@ Personal Portfolio:
 <img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>
 
 
-[![GitHub followers](https://img.shields.io/github/followers/RajanPatel97.svg?style=social&label=Follow)](https://github.com/RajanPatel97)
+[![GitHub followers](https://img.shields.io/github/followers/ml7715.svg?style=social&label=Follow)](https://github.com/ml7715)
 
 Role:
 
@@ -50,7 +50,7 @@ Personal Portfolio:
 <img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>
 
 
-[![GitHub followers](https://img.shields.io/github/followers/RajanPatel97.svg?style=social&label=Follow)](https://github.com/RajanPatel97)
+[![GitHub followers](https://img.shields.io/github/followers/jovanhan2.svg?style=social&label=Follow)](https://github.com/jovanhan2)
 
 Role:
 
@@ -64,7 +64,7 @@ Personal Portfolio:
 <img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>
 
 
-[![GitHub followers](https://img.shields.io/github/followers/RajanPatel97.svg?style=social&label=Follow)](https://github.com/RajanPatel97)
+[![GitHub followers](https://img.shields.io/github/followers/szetyng.svg?style=social&label=Follow)](https://github.com/szetyng)
 
 Role:
 
@@ -78,7 +78,7 @@ Personal Portfolio:
 <img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>
 
 
-[![GitHub followers](https://img.shields.io/github/followers/RajanPatel97.svg?style=social&label=Follow)](https://github.com/RajanPatel97)
+[![GitHub followers](https://img.shields.io/github/followers/kavinwinson.svg?style=social&label=Follow)](https://github.com/kavinwinson)
 
 Role:
 
@@ -92,7 +92,7 @@ Personal Portfolio:
 <img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>
 
 
-[![GitHub followers](https://img.shields.io/github/followers/RajanPatel97.svg?style=social&label=Follow)](https://github.com/RajanPatel97)
+[![GitHub followers](https://img.shields.io/github/followers/LukeyQ1.svg?style=social&label=Follow)](https://github.com/LukeyQ1)
 
 
 Role:
