@@ -31,8 +31,9 @@ Personal Portfolio:
 
 ### Rajan Patel
 
-<img style="float:left;" src =https://upload.wikimedia.org/wikipedia/en/b/b1/Portrait_placeholder.png>
-<img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>
+![<img style="float:left>](https://avatars2.githubusercontent.com/u/24573742?s=460&v=5x5)
+
+<img style="float:left;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>
 
 
 [![GitHub followers](https://img.shields.io/github/followers/RajanPatel97.svg?style=social&label=Follow)](https://github.com/RajanPatel97)
