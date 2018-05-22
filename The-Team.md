@@ -31,7 +31,7 @@ Personal Portfolio:
 
 ### Rajan Patel
 
-![<img style="float:left>](https://media.licdn.com/dms/image/C5103AQFX2VCp60P9mg/profile-displayphoto-shrink_100_100/0?e=1532563200&v=beta&t=sqNCzVAvdE1vyG0jV5trQ-1kiyLon7gETsC65KzIazk)
+![](https://media.licdn.com/dms/image/C5103AQFX2VCp60P9mg/profile-displayphoto-shrink_100_100/0?e=1532563200&v=beta&t=sqNCzVAvdE1vyG0jV5trQ-1kiyLon7gETsC65KzIazk)
 
 <img style="float:left;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>
 
