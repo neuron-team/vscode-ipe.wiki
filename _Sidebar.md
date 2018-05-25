@@ -19,7 +19,13 @@
      * Week 5
      * Week 6
    * [Summaries from Client Meetings](https://github.com/lorenzo2897/vscode-ipe/wiki/Summaries-from-Client-Meetings)
+     * Meeting 1 
+     * Meeting 2
+     * Meeting 3
    * [Progress Reports for Supervisor](https://github.com/lorenzo2897/vscode-ipe/wiki/Progress-Reports-for-Supervisor)
+     * Progress Report 1
+     * Progress Report 2
+     * Progress Report 3
 * **Promotional Material**
    * [Leaflet](https://github.com/lorenzo2897/vscode-ipe/wiki/Leaflet)
    * [Hackbooth Poster](https://github.com/lorenzo2897/vscode-ipe/wiki/Hackbooth-Poster)
