@@ -11,7 +11,13 @@
    * [Report of Ethical Consequences](https://github.com/lorenzo2897/vscode-ipe/wiki/Report-of-Ethical-Consequences) 
    * [Sustainability Report](https://github.com/lorenzo2897/vscode-ipe/wiki/Sustainability-Report)
 * **Meetings**
-   * [Team Meeting Minutes](https://github.com/lorenzo2897/vscode-ipe/wiki/Team-Meeting-Minutes)
+   * Team Meeting Minutes
+     * Week 1
+     * Week 2
+     * Week 3
+     * Week 4
+     * Week 5
+     * Week 6
    * [Summaries from Client Meetings](https://github.com/lorenzo2897/vscode-ipe/wiki/Summaries-from-Client-Meetings)
    * [Progress Reports for Supervisor](https://github.com/lorenzo2897/vscode-ipe/wiki/Progress-Reports-for-Supervisor)
 * **Promotional Material**
