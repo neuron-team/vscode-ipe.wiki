@@ -12,7 +12,7 @@
    * [Sustainability Report](https://github.com/lorenzo2897/vscode-ipe/wiki/Sustainability-Report)
 * **Meetings**
    * Team Meeting Minutes
-     * Week 1
+     * [Week 1](https://github.com/lorenzo2897/vscode-ipe/wiki/Week-1-Team-Meeting-Minutes)
      * Week 2
      * Week 3
      * Week 4
