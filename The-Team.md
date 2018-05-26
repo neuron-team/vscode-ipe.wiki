@@ -25,7 +25,7 @@
 
 ### Marco Lavalle
 
-![](https://media.licdn.com/dms/image/C5603AQHpwCFAD7ko8g/profile-displayphoto-shrink_200_200/0?e=1532563200&v=beta&t=HpmwNiI0-SSdHNKFc0JjDrvDiJADxp9EjKJd_ljNVZ4)
+![](https://media.licdn.com/dms/image/C5603AQHpwCFAD7ko8g/profile-displayphoto-shrink_800_800/0?e=1532563200&v=beta&t=HpmwNiI0-SSdHNKFc0JjDrvDiJADxp9EjKJd_ljNVZ4)
 [<img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>](https://www.linkedin.com/in/rajan-patel-361968123/)
 
 [![GitHub followers](https://img.shields.io/github/followers/ml7715.svg?style=social&label=Follow)](https://github.com/ml7715)
