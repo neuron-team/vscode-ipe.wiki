@@ -5,3 +5,4 @@
 ![Code Climate](https://codeclimate.com/github/boennemann/badges.svg)
 ![Build Status](https://semaphoreapp.com/api/v1/projects/d4cca506-99be-44d2-b19e-176f36ec8cf1/128505/shields_badge.svg)
 
+![](https://telerain.com/wp-content/uploads/2016/12/angular2_typescript_logo.png)
