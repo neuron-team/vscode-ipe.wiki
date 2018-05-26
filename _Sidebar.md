@@ -1,4 +1,4 @@
-![](https://user-images.githubusercontent.com/21155213/31318911-51c6f746-ac73-11e7-94e5-fdf8a6e9a08d.png)
+![PLACEHOLDER](https://react-etc.net/files/2016-11/debug-chrome-node-visual-studio.png)
 * [**Project Overview**](https://github.com/lorenzo2897/vscode-ipe/wiki)
 * [**Installation Instructions**](https://github.com/lorenzo2897/vscode-ipe/wiki/Installation-Instructions)
 * [**Source Code**](https://github.com/lorenzo2897/vscode-ipe)
