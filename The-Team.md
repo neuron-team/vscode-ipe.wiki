@@ -71,8 +71,8 @@
 
 ### Luke Quinlan
 
-![](https://media.licdn.com/dms/image/C4D03AQHCipzvhWSjvQ/profile-displayphoto-shrink_200_200/0?e=1532563200&amp;v=beta&amp;t=TDtTicRX4FRgCHp5XWgTB3zGEvkbWTIXy9Ivul9SOoY)
-[<img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>](https://www.linkedin.com/in/luke-quinlan/)
+
+<img src="https://media.licdn.com/dms/image/C4D03AQHCipzvhWSjvQ/profile-displayphoto-shrink_800_800/0?e=1532563200&v=beta&t=TDtTicRX4FRgCHp5XWgTB3zGEvkbWTIXy9Ivul9SOoY" width="200" height="200" /> [<img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>](https://www.linkedin.com/in/luke-quinlan/)
 
 [![GitHub followers](https://img.shields.io/github/followers/LukeyQ1.svg?style=social&label=Follow)](https://github.com/LukeyQ1)
 
