@@ -25,7 +25,7 @@
 
 ### Marco Lavalle
 
-![](https://media.licdn.com/dms/image/C5603AQHpwCFAD7ko8g/profile-displayphoto-shrink_200_200/0?e=1532563200&v=beta&t=HpmwNiI0-SSdHNKFc0JjDrvDiJADxp9EjKJd_ljNVZ4)
+![](https://avatars0.githubusercontent.com/u/17273368?s=200&v=4)
 [<img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>](https://www.linkedin.com/in/marco-lavalle-133742105/)
 
 [![GitHub followers](https://img.shields.io/github/followers/ml7715.svg?style=social&label=Follow)](https://github.com/ml7715)
@@ -38,7 +38,7 @@
 ### Louis Kueh
 
 ![](https://avatars1.githubusercontent.com/u/2521843?s=200&v=4)
-[<img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>](https://www.linkedin.com/in/rajan-patel-361968123/)
+[<img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>](https://www.linkedin.com/in/louis-kueh-190761110/)
 
 [![GitHub followers](https://img.shields.io/github/followers/jovanhan2.svg?style=social&label=Follow)](https://github.com/jovanhan2)
 
@@ -50,7 +50,7 @@
 ### Sze Tyng Lee
 
 ![](https://avatars1.githubusercontent.com/u/19592005?s=200&v=4)
-[<img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>](https://www.linkedin.com/in/rajan-patel-361968123/)
+[<img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>](https://www.linkedin.com/in/sze-tyng-lee-324745122/)
 
 [![GitHub followers](https://img.shields.io/github/followers/szetyng.svg?style=social&label=Follow)](https://github.com/szetyng)
 
@@ -61,7 +61,7 @@
 ### Kavin Winson
 
 ![](https://avatars0.githubusercontent.com/u/23655667?s=200&v=4)
-[<img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>](https://www.linkedin.com/in/rajan-patel-361968123/)
+[<img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>](https://www.linkedin.com/in/kavin-winson-13b15113b//)
 
 [![GitHub followers](https://img.shields.io/github/followers/kavinwinson.svg?style=social&label=Follow)](https://github.com/kavinwinson)
 
@@ -72,7 +72,7 @@
 ### Luke Quinlan
 
 ![](https://media.licdn.com/dms/image/C4D03AQHCipzvhWSjvQ/profile-displayphoto-shrink_200_200/0?e=1532563200&amp;v=beta&amp;t=TDtTicRX4FRgCHp5XWgTB3zGEvkbWTIXy9Ivul9SOoY)
-[<img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>](https://www.linkedin.com/in/rajan-patel-361968123/)
+[<img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>](https://www.linkedin.com/in/luke-quinlan/)
 
 [![GitHub followers](https://img.shields.io/github/followers/LukeyQ1.svg?style=social&label=Follow)](https://github.com/LukeyQ1)
 
