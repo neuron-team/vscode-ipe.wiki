@@ -14,7 +14,7 @@
    * Team Meeting Minutes
      * [Week 1](https://github.com/lorenzo2897/vscode-ipe/wiki/Week-1-Team-Meeting-Minutes)
      * [Week 2](https://github.com/lorenzo2897/vscode-ipe/wiki/Week-2-Team-Meeting-Minutes)
-     * Week 3
+     * [Week 3](https://github.com/lorenzo2897/vscode-ipe/wiki/Week-3-Team-Meeting-Minutes)
      * Week 4
      * Week 5
      * Week 6
