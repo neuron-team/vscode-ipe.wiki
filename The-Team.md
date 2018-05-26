@@ -37,15 +37,13 @@
 
 ### Louis Kueh
 
-<img style="float:left;" src =https://upload.wikimedia.org/wikipedia/en/b/b1/Portrait_placeholder.png>
-<img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>
-
+![](https://avatars1.githubusercontent.com/u/2521843?s=200&v=4)
+[<img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>](https://www.linkedin.com/in/rajan-patel-361968123/)
 
 [![GitHub followers](https://img.shields.io/github/followers/jovanhan2.svg?style=social&label=Follow)](https://github.com/jovanhan2)
 
-Role:
+<img style="float:right;" src=https://cdn3.iconfinder.com/data/icons/security-and-protection/512/idetification_security_identity_card_flat_icon-24.png>        [Personal Portfolio](http://louiskueh.com/)
 
-Personal Portfolio:[louiskueh.com](http://louiskueh.com/)
 
 ***
 
