@@ -23,7 +23,7 @@
      * Meeting 2
      * Meeting 3
    * Progress Reports for Supervisor
-     * Progress Report 1
+     * [Progress Report 1](https://github.com/lorenzo2897/vscode-ipe/wiki/Progress-Report-1)
      * [Progress Report 2](https://github.com/lorenzo2897/vscode-ipe/wiki/Progress-Report-2)
      * Progress Report 3
 * **Promotional Material**
