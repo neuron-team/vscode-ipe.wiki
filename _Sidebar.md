@@ -1,3 +1,4 @@
+![](https://user-images.githubusercontent.com/936441/31341439-c229c93c-ad09-11e7-8bc9-5dc3ed9f5b30.png)
 * [**Project Overview**](https://github.com/lorenzo2897/vscode-ipe/wiki)
 * [**Installation Instructions**](https://github.com/lorenzo2897/vscode-ipe/wiki/Installation-Instructions)
 * [**Source Code**](https://github.com/lorenzo2897/vscode-ipe)
