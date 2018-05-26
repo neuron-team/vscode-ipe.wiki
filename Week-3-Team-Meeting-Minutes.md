@@ -1,4 +1,4 @@
-### Tuesday, 15th May 2018, 1pm
+## Tuesday, 15th May 2018, 1pm
 On May 15th the next meeting took place and significant progress had been made in that the following 17 Github issues had been solved:
 
        * calls to stdin hang the interpreter bug
