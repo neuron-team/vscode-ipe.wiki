@@ -5,4 +5,4 @@
 ![Code Climate](https://codeclimate.com/github/boennemann/badges.svg)
 ![Build Status](https://semaphoreapp.com/api/v1/projects/d4cca506-99be-44d2-b19e-176f36ec8cf1/128505/shields_badge.svg)
 
-![](https://secure.meetupstatic.com/photos/event/a/7/e/a/600_462822986.jpeg)
+![PLACEHOLDER](https://secure.meetupstatic.com/photos/event/a/7/e/a/600_462822986.jpeg)
