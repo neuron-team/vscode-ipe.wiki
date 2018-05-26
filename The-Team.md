@@ -1,7 +1,7 @@
 ## Team Members
 ### Rajan Patel 
 
-![](https://media.licdn.com/dms/image/C5103AQFX2VCp60P9mg/profile-displayphoto-shrink_200_200/0?e=1532563200&v=beta&t=sqNCzVAvdE1vyG0jV5trQ-1kiyLon7gETsC65KzIazk)
+![https://www.linkedin.com/in/rajan-patel-361968123/](https://media.licdn.com/dms/image/C5103AQFX2VCp60P9mg/profile-displayphoto-shrink_200_200/0?e=1532563200&v=beta&t=sqNCzVAvdE1vyG0jV5trQ-1kiyLon7gETsC65KzIazk)
 <img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>
 
 [![GitHub followers](https://img.shields.io/github/followers/RajanPatel97.svg?style=social&label=Follow)](https://github.com/RajanPatel97)
