@@ -32,7 +32,7 @@
        * show run status of a python script in the status bar
        * filtering cards based on a search query
        * optimising memory usage (destroying cards when hidden)
-saving state
+         saving state
        * frontend: syntax highlighting of input code
        * import python packages before anything executes
 
