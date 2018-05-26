@@ -19,7 +19,7 @@
      * Week 5
      * Week 6
    * Summaries from Client Meetings
-     * [Meeting 1]() 
+     * [Meeting 1](https://github.com/lorenzo2897/vscode-ipe/wiki/Client-Meeting-1) 
      * Meeting 2
      * Meeting 3
    * Progress Reports for Supervisor
