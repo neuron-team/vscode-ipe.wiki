@@ -46,4 +46,4 @@
 * We split out tasks to do over the next few days by assigning ourselves github issues
 * Meanwhile, Rajan will be creating a survey for academics and the first draft of the leaflet
 
-### Next meeting: Tuesday 15th
+### Next meeting: Tuesday 15th May
