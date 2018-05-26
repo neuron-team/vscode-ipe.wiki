@@ -60,27 +60,20 @@
 
 ### Kavin Winson
 
-<img style="float:left;" src =https://upload.wikimedia.org/wikipedia/en/b/b1/Portrait_placeholder.png>
-<img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>
-
+![](https://avatars0.githubusercontent.com/u/23655667?s=200&v=4)
+[<img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>](https://www.linkedin.com/in/rajan-patel-361968123/)
 
 [![GitHub followers](https://img.shields.io/github/followers/kavinwinson.svg?style=social&label=Follow)](https://github.com/kavinwinson)
 
-Role:
-
-Personal Portfolio:
+<img style="float:right;" src=https://cdn3.iconfinder.com/data/icons/security-and-protection/512/idetification_security_identity_card_flat_icon-24.png>        [Personal Portfolio](http://louiskueh.com/)
 
 ***
 
 ### Luke Quinlan
 
-<img style="float:left;" src =https://upload.wikimedia.org/wikipedia/en/b/b1/Portrait_placeholder.png>
-<img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>
-
+![](https://media.licdn.com/dms/image/C4D03AQHCipzvhWSjvQ/profile-displayphoto-shrink_200_200/0?e=1532563200&amp;v=beta&amp;t=TDtTicRX4FRgCHp5XWgTB3zGEvkbWTIXy9Ivul9SOoY)
+[<img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>](https://www.linkedin.com/in/rajan-patel-361968123/)
 
 [![GitHub followers](https://img.shields.io/github/followers/LukeyQ1.svg?style=social&label=Follow)](https://github.com/LukeyQ1)
 
-
-Role:
-
-Personal Portfolio:
+<img style="float:right;" src=https://cdn3.iconfinder.com/data/icons/security-and-protection/512/idetification_security_identity_card_flat_icon-24.png>        [Personal Portfolio](http://louiskueh.com/)
