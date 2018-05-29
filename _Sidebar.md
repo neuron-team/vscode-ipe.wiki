@@ -1,4 +1,4 @@
-![PLACEHOLDER](https://react-etc.net/files/2016-11/debug-chrome-node-visual-studio.png)
+![](http://www.bionicinterface.com/web/googida/art4ever/a0190/n02.gif)
 * [**Project Overview**](https://github.com/lorenzo2897/vscode-ipe/wiki)
 * [**Installation Instructions**](https://github.com/lorenzo2897/vscode-ipe/wiki/Installation-Instructions)
 * **User Guide**
