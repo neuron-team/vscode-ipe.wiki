@@ -1,5 +1,7 @@
 # Report of Ethical Consequences
-### PLACEHOLDER TEXT BELOW
+
+When developing software that is meant to fulfil the requirements of an industrial client and the needs of an end-user there are a few important ethical considerations to take in account. These considerations span from the onset of project development to final end user usage. 
+
 The tech world has always been long on power and short on thinking about the ramifications of this power. If it can be built, there will always be someone who will build it without contemplating a safer, saner way of doing so, let alone whether the technology should even be built in the first place. The software gets written. Who cares where and how it's used? That's a task for somebody in some corner office.
 
 While ethics courses have become a staple of physical-world engineering degrees, they remain a begrudging anomaly in computer science pedagogy. Yet as software takes over more of our life, the ethical ramifications of decisions made by programmers only become greater. Now that our code is in refrigerators, thermostats, smoke alarms, and more, the wrong moves, a lack of foresight, or downright dubious decision-making can haunt humanity everywhere it goes.
