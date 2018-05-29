@@ -34,5 +34,5 @@
 * [**The Team**](https://github.com/lorenzo2897/vscode-ipe/wiki/The-Team)
 * [**Licences**](https://github.com/lorenzo2897/vscode-ipe/wiki/Licences)
 * [**Acknowledgements**](https://github.com/lorenzo2897/vscode-ipe/wiki/Acknowledgements)
-* [**Help & Support**]()
-* [**References**]()
+* [**Help & Support**](https://github.com/lorenzo2897/vscode-ipe/wiki/Help-&-Support)
+* [**References**](https://github.com/lorenzo2897/vscode-ipe/wiki/References)
