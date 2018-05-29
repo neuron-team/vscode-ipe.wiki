@@ -35,5 +35,5 @@
 * [**Licences**](https://github.com/lorenzo2897/vscode-ipe/wiki/Licences)
 * [**Acknowledgements**](https://github.com/lorenzo2897/vscode-ipe/wiki/Acknowledgements)
 * [**Help & Support**](https://github.com/lorenzo2897/vscode-ipe/wiki/Help-&-Support)
-* [**Feedback**]()
+* [**Feedback**](https://github.com/lorenzo2897/vscode-ipe/wiki/Feedback)
 * [**References**](https://github.com/lorenzo2897/vscode-ipe/wiki/References)
