@@ -1,6 +1,7 @@
 ![PLACEHOLDER](https://react-etc.net/files/2016-11/debug-chrome-node-visual-studio.png)
 * [**Project Overview**](https://github.com/lorenzo2897/vscode-ipe/wiki)
 * [**Installation Instructions**](https://github.com/lorenzo2897/vscode-ipe/wiki/Installation-Instructions)
+* **User Guide**
 * [**Source Code**](https://github.com/lorenzo2897/vscode-ipe)
 * **Design Lifecycle**
    * [Design Specification](https://github.com/lorenzo2897/vscode-ipe/wiki/Design-Specification)
@@ -33,3 +34,4 @@
 * [**The Team**](https://github.com/lorenzo2897/vscode-ipe/wiki/The-Team)
 * [**Licences**](https://github.com/lorenzo2897/vscode-ipe/wiki/Licences)
 * [**Acknowledgements**](https://github.com/lorenzo2897/vscode-ipe/wiki/Acknowledgements)
+* **Help & Support**
