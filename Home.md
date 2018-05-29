@@ -1,5 +1,4 @@
-# Neuron - A VS Code Extension
-## Microsoft VS Code Interactive Programming Experience Documentation
+# Microsoft VS Code IPE Documentation
 
 ![Open Source Love](https://badges.frapsoft.com/os/v1/open-source.svg?v=102)
 ![Open Source Love](https://badges.frapsoft.com/os/mit/mit.svg?v=102)
