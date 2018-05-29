@@ -1,5 +1,4 @@
 ![NEURON](http://www.bionicinterface.com/web/googida/art4ever/a0190/n02.gif)
-# Neuron
 * [**Project Overview**](https://github.com/lorenzo2897/vscode-ipe/wiki)
 * [**Installation Instructions**](https://github.com/lorenzo2897/vscode-ipe/wiki/Installation-Instructions)
 * **User Guide**
