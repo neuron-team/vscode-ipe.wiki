@@ -1,6 +1,6 @@
 # Summary of Client Meeting 2
 
-## 30th May 2018 17:00-18:00
+## 30 May 2018 17:00-18:00
 
 ### Progress since last meeting
 * Went through all implemented features on alpha version via screen share on Skype
