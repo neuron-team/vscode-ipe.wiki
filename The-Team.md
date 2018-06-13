@@ -38,11 +38,11 @@
 ### Louis Kueh
 
 ![](https://avatars1.githubusercontent.com/u/2521843?s=200&v=4)
-[<img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>](https://www.linkedin.com/in/louis-kueh-190761110/)
+[<img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>](https://www.linkedin.com/in/louiskueh/)
 
 [![GitHub followers](https://img.shields.io/github/followers/jovanhan2.svg?style=social&label=Follow)](https://github.com/jovanhan2)
 
-<img style="float:right;" src=https://cdn3.iconfinder.com/data/icons/security-and-protection/512/idetification_security_identity_card_flat_icon-24.png>        [Personal Portfolio](http://louiskueh.com/)
+<img style="float:right;" src=https://cdn3.iconfinder.com/data/icons/security-and-protection/512/idetification_security_identity_card_flat_icon-24.png>        [Personal Portfolio](https://louiskueh.com/oldWebsite/)
 
 
 ***
