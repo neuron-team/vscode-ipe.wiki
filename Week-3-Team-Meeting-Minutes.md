@@ -45,4 +45,4 @@ The following new issues had been opened:
 * Rajan has ordered materials to produce a 3d leaflet and created a Github wiki which will be used for the documentation deliverable. 
 * Microsoft said they would reschedule another meeting date when they are free. They will aim to have them on a regular cadence when they are free to meet. 
 
-### Next Team Meeting: Tuesday 22nd May
+### Next Meeting: Tuesday 22nd May
