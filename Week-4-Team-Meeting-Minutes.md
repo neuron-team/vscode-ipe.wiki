@@ -50,4 +50,4 @@
 ### Next Steps
 • Microsoft have been in touch and we have arranged a meeting with them for Wednesday 30th May to discuss our progress and obtain feedback on our prototype alpha extension.
 
-### Next team meeting: Friday 25th May. 
+### Next meeting: Friday 25th May 
