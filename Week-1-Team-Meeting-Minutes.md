@@ -47,4 +47,4 @@
 * Lorenzo: make initial mockups
 * Everybody: gather questions to ask Microsoft team
 
-### Next meeting: Thursday 3rd May @3pm
+### Next meeting: Thursday 3rd May
