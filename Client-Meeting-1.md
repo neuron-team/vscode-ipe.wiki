@@ -1,6 +1,6 @@
 # Summary From Client Meeting
 ## 3 May 2018, 17:00-18:00
-### Goal
+### Objective
 * Make Visual Studio Code the EDITOR of choice for data scientists
 * Not recreated Jupyter -> Useful Visual Tools with perks of editor
 
@@ -32,7 +32,7 @@
 * Questions must not be bias nor leading to any particular answer
 * Lee Stott has connections for us to circulate a questionnaire
 
-### Misc.
+### Miscellaneous
 * Make sure it can be extended to R. Develop in a general, language agnostic way
 * Meeting with the Microsoft team scheduled every 2 weeks; on demand as needed.
 * Use GitHub. Slack to communicate. Email if more urgent.
