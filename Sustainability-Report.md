@@ -1,5 +1,7 @@
 Sustainability Report
 
+THIS IS PLACEHOLDER TEXT BELOW
+
 Equality is an important aspect in todays diverse communities, which plays a significant role in communities social
 sus-tainability. This paper looks into modeling equality as a social
 sustainability dimension using a generic model of sustainability.
