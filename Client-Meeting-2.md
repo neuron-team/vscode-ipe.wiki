@@ -1,20 +1,19 @@
-Summary of Client Meeting 2
+# Summary of Client Meeting 2
 
-30th May 2018
+## 30th May 2018 17:00-18:00
 
-Progress since last meeting
-Went through all our features via screen share on skype
-We fixed a preserve whitespace issue regarding line spacing on python card, this was working but stopped after a fix, we raised a github issue and created a unit test in response. 
+### Progress since last meeting
+* Went through all implemented features on alpha version via screen share on Skype
+* Fixed a white-space preservation issue regarding line spacing on python card which was working but stopped after a fix. An Issue was raised on GitHub and a unit test was created in response. 
 
-Microsoft suggestions
-add output search for users
-add button for jupyter for export
-asked about infer card names algorithm; the choice of algorithm was a question included in survey
-add kernel restarting button if it crashes
-launch instance of jupyter instead of just the file - ask users
-add import notebook feature into editor, inject cards into python file
-load notebook and re-export option - ask the users, could be unprompted in most cases
-general concept - make it easy to edit an ipynb file in editor and go in between jupyter and extension
+### Suggestions from Microsoft
+* add search output option for users
+* add button for export to jupyter
+* asked about infer card names algorithm; the choice of algorithm was a question included in survey
+* add 'restart kernel' button if it crashes
+* add launch instance of jupyter instead of just the file - ask users
+* add import notebook feature into editor, inject cards into python file
+* load notebook and re-export option - ask the users, could be unprompted in most cases. general concept - make it easy to edit an ipynb file in editor and go in between jupyter and extension
 
 summary questions
 output pane - how are we rendering 
