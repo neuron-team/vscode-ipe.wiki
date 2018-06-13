@@ -1,4 +1,4 @@
-![NEURON](https://github.com/RajanPatel97/neuron/blob/master/Images/logo_pink.png)
+![NEURON](https://github.com/RajanPatel97/neuron/blob/master/Images/logo_blue.png)
 * [**Project Overview**](https://github.com/lorenzo2897/vscode-ipe/wiki)
 * [**Installation Instructions**](https://github.com/lorenzo2897/vscode-ipe/wiki/Installation-Instructions)
 * **User Guide**
