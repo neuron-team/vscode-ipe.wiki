@@ -23,16 +23,13 @@
   * We Injected loads of cells to stress test, and pushed extension to its limits until it crashes and monitored memory usage. The plotly library slows down on stress test, but we can have up to 500 card instances before the slow down.
 * Why was a export to browser function requested? - The Team
   * VS Code guidelines prohibit dual windows which can help compare multiple plots and maximize screen real estate. They don't care if it is in jupyter or a standard browser, its more about using multiple screen real estate and comparing things side by side.
-* What do we call the extension?
+* What do we call the extension? - The Team
   * VS Code Interactive Programming Experience is the internal high level Microsoft name, we can come up with a code-name for the extension
+* How tightly should we couple to the Jupyter Kernel?
+  * The extension should be agnostic of back-end to the user. The extension has loose coupling to a particular language which is good because it can switch between languages easily. Being tightly coupled to jupyter is fine, because Azure Notebooks uses Jupyter Kernel.
 
-
-
-agostic of back-end - they want loose coupling to language so can switch between language easily
-being tightly coupled to jupyter is fine, but python is not, but we are not tightly coupled to python anyway.
-they said it was fantastic
-
-set up weekly meetings as deadlines approach
-send mail when we have etension pre realese ready
-
-Contacted Lee Stott about presentation, he provided some guidance about Microsoft branding and presentation
+### General Comments
+* Extension is 'fantastic' and lots of potential to add more useful functionality
+* Set up weekly meetings as deadlines approach
+* Send e-mail when the next extension pre-realease is ready on GitHub
+* Contacted Lee Stott about presentation, he provided some guidance about Microsoft branding and presentation 
