@@ -9,31 +9,30 @@
 ### Suggestions from Microsoft
 * add search output option for users
 * add button for export to jupyter
-* asked about infer card names algorithm; the choice of algorithm was a question included in survey
+* asked about infer card names algorithm; the choice of algorithm was a question included in user survey
 * add 'restart kernel' button if it crashes
-* add launch instance of jupyter instead of just the file - ask users
-* add import notebook feature into editor, inject cards into python file
-* load notebook and re-export option - ask the users, could be unprompted in most cases. general concept - make it easy to edit an ipynb file in editor and go in between jupyter and extension
+* add 'import jupyter notebook' feature into editor, inject individual cards into a python file
+* load notebook and re-export option - ask the users, could be unprompted in most cases. The general concept - make it easy to edit a .ipynb file in editor and go between jupyter and the extension
+* add ability to have spreadsheets and grid control, not just data frame viewing but manipulations
+* add options for user to disable or enable features
 
-summary questions
-output pane - how are we rendering 
-inject loads of cells to stress test, push until crash (monitor memory usage)
-set up weekly meetings as deadlines approach
-browser - compare things side by side
-vs code guidelines prohibit dual windows which can help comprare multiple plots so thats why a browser is required - make use of screen real estate. They don't care if it is in jupyter or a standard browser, its more about using multiple screen real estate.
-VS Code Interactive Programming Experience is the internal high level Microsoft name
-come up with a codename for extension
-ability to have spreadsheets and grid control, not just data frame viewing but manipulations
-once you type of object in card naming algorithm
-user testing for the naming algorithm
-be careful about how you word the questions for user testing
-options for user to disable or enable features
+### Summary of Q&A with Microsoft
+* How is the output rendered? - Microsoft
+  * Objects are taken from integrated jupyter kernel and we render the html
+* How efficient is the extension? - Microsoft
+  * We Injected loads of cells to stress test, and pushed extension to its limits until it crashes and monitored memory usage. The plotly library slows down on stress test, but we can have up to 500 card instances before the slow down.
+* Why was a export to browser function requested? - The Team
+  * VS Code guidelines prohibit dual windows which can help compare multiple plots and maximize screen real estate. They don't care if it is in jupyter or a standard browser, its more about using multiple screen real estate and comparing things side by side.
+* What do we call the extension?
+  * VS Code Interactive Programming Experience is the internal high level Microsoft name, we can come up with a code-name for the extension
+
+
+
 agostic of back-end - they want loose coupling to language so can switch between language easily
 being tightly coupled to jupyter is fine, but python is not, but we are not tightly coupled to python anyway.
 they said it was fantastic
 
-plotly has issues with slow down on stress test
-but we can have up to 500 card instances before slow down
+set up weekly meetings as deadlines approach
 send mail when we have etension pre realese ready
 
 Contacted Lee Stott about presentation, he provided some guidance about Microsoft branding and presentation
