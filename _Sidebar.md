@@ -1,7 +1,7 @@
 ![NEURON](https://github.com/RajanPatel97/neuron/blob/master/Images/logo_blue.png)
 * [**Project Overview**](https://github.com/lorenzo2897/vscode-ipe/wiki)
 * [**Installation Instructions**](https://github.com/lorenzo2897/vscode-ipe/wiki/Installation-Instructions)
-* **User Guide**
+* [**User Guide**](https://github.com/lorenzo2897/vscode-ipe/wiki/User-Guide)
 * [**Source Code**](https://github.com/lorenzo2897/vscode-ipe)
 * **Design Lifecycle**
    * [Design Specification](https://github.com/lorenzo2897/vscode-ipe/wiki/Design-Specification)
