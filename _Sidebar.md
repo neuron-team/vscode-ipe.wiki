@@ -1,4 +1,4 @@
-![NEURON](http://www.bionicinterface.com/web/googida/art4ever/a0190/n02.gif)
+![NEURON](https://github.com/RajanPatel97/neuron/blob/master/Images/logo_pink_blue.png)
 * [**Project Overview**](https://github.com/lorenzo2897/vscode-ipe/wiki)
 * [**Installation Instructions**](https://github.com/lorenzo2897/vscode-ipe/wiki/Installation-Instructions)
 * **User Guide**
