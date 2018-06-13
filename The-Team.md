@@ -50,7 +50,7 @@
 ### Sze Tyng Lee
 
 ![](https://avatars1.githubusercontent.com/u/19592005?s=200&v=4)
-[<img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>](https://www.linkedin.com/in/sze-tyng-lee-324745122/)
+[<img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>](https://www.linkedin.com/in/leeszetyng/)
 
 [![GitHub followers](https://img.shields.io/github/followers/szetyng.svg?style=social&label=Follow)](https://github.com/szetyng)
 
