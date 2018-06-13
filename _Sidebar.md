@@ -20,10 +20,12 @@
      * [Week 4](https://github.com/lorenzo2897/vscode-ipe/wiki/Week-4-Team-Meeting-Minutes)
      * Week 5
      * Week 6
+     * Week 7
    * _Summaries from Client Meetings_
      * [Client Meeting 1](https://github.com/lorenzo2897/vscode-ipe/wiki/Client-Meeting-1) 
      * [Client Meeting 2](https://github.com/lorenzo2897/vscode-ipe/wiki/Client-Meeting-2)
      * [Client Meeting 3](https://github.com/lorenzo2897/vscode-ipe/wiki/Client-Meeting-3)
+     * Client Meeting 4 
    * _Progress Reports for Supervisor_
      * [Progress Report 1](https://github.com/lorenzo2897/vscode-ipe/wiki/Progress-Report-1)
      * [Progress Report 2](https://github.com/lorenzo2897/vscode-ipe/wiki/Progress-Report-2)
