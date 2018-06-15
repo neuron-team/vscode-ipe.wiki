@@ -30,7 +30,11 @@
   * Automatically Detect and Import Modules/Libraries
   * Automatically Detect and Install Dependencies
 * **Jupyter Integration**
-  * 
+  * Select Multiple Cards to Delete
+  * Export Cards to Jupyter
+  * Import Jupyter Notebooks
+  * Re-Order Imported Jupyter Cells
+  * Export Modified Cells back to Jupyter
 
 Click on the link below to download our demonstration script written in Python, which you can open in neuron. It takes you step by step on how to use all of the features shown in the video above from the very basic features to the more complex ones:
 
