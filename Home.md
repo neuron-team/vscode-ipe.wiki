@@ -8,5 +8,5 @@
 This Project was carried out by Third Year Students at Imperial College London. Issued by Microsoft, the project was undertaken with the objective to create an 'Interactive Programming Experience' that combines 'The rich editor experience in Visual Studio Code with the interactive programming model of Jupyter Notebooks'.
 
 
-![PLACEHOLDER](https://www.rethinkdb.com/assets/images/posts/2016-01-29-angular-typescript-banner.png)
+
 
