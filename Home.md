@@ -9,14 +9,13 @@ This Project was carried out by Third Year Students at Imperial College London. 
 
 Getting Started Quick Links:
 
-* 
+* [Download Latest Version of neuron](https://github.com/lorenzo2897/vscode-ipe/releases)
 
-* 
+* [Installation Instructions](https://github.com/lorenzo2897/vscode-ipe/wiki/Installation-Instructions)
 
-* 
+* [User Guide](https://github.com/lorenzo2897/vscode-ipe/wiki/User-Guide)
 
-**Introduction**  
-The rise of the data science industry over the past decade can be attributed to the fast adoption of IoT products and social media sites, resulting in monumental amounts of data. Machine Learning can then be used to find patterns or develop algorithms with this data to improve services, tailor advertising and consumer content along with many other applications.  
+The data science industry over the past decade can be attributed to the fast adoption of IoT products and social media sites, resulting in monumental amounts of data. Machine Learning can then be used to find patterns or develop algorithms with this data to improve services, tailor advertising and consumer content along with many other applications.  
 
 **Background**  
 There are an estimated 3 million data scientists in the world today[1] and the demand for these professionals is expected to grow by 39% before 2020[2]. As a result, more sophisticated and powerful development tools are required for data scientists to carry out their work.
