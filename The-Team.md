@@ -1,3 +1,5 @@
+![](https://github.com/RajanPatel97/neuron/blob/master/Images/IMG_20180614_150206718_HDR.jpg?s=100)
+***
 ## Team Members
 ### Rajan Patel 
 ![](https://media.licdn.com/dms/image/C5103AQFX2VCp60P9mg/profile-displayphoto-shrink_200_200/0?e=1532563200&v=beta&t=sqNCzVAvdE1vyG0jV5trQ-1kiyLon7gETsC65KzIazk)
@@ -76,5 +78,3 @@
 [![GitHub followers](https://img.shields.io/github/followers/LukeyQ1.svg?style=social&label=Follow)](https://github.com/LukeyQ1)
 
 <img style="float:right;" src=https://cdn3.iconfinder.com/data/icons/security-and-protection/512/idetification_security_identity_card_flat_icon-24.png>        [Personal Portfolio](http://louiskueh.com/)
-
-![](https://github.com/RajanPatel97/neuron/blob/master/Images/IMG_20180614_150206718_HDR.jpg)
