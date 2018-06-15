@@ -1,6 +1,10 @@
-The user guide for neuron is summarised nicely in the demonstration video below. The user is taken step by step on how to use the following features:
+## The User Guide for neuron is summarized succinctly in the Demonstration Video below:
+***
+[![Demonstration Video](https://j.gifs.com/9QzNzx.gif)](https://www.youtube.com/watch?v=amuV0z9eVg4)
+***
+### The user is taken step by step on how to use the following features:
 
-* Interface
+* **Interface**
   * Interactive Execution
   * Reorder Cards
   * Collapse and Expand Inputs and Outputs on the Cards and the Card itself
@@ -8,21 +12,25 @@ The user guide for neuron is summarised nicely in the demonstration video below.
   * Edit Titles of Cards
   * Search Cards 
   * Regular Expression (RegEx) Search
+* **Outputs**
   * Render Images
   * Render SVGs
   * Render Tables
   * Plot Graphs
   * Support for Library Functions
- 
-* Outputs
-* Data Analysis
-* Smart Imports
-* Jupyter Integration
-
-
-***
-[![Demonstration Video](https://j.gifs.com/9QzNzx.gif)](https://www.youtube.com/watch?v=amuV0z9eVg4)
-***
+  * Render and Edit Markdown cards
+  * R Support
+  * Latex Support
+  * PDF Support
+  * Interactive Output Pane
+  * GeoJSON Support
+* **Data Analysis**
+  * Example Usage
+* **Smart Imports**
+  * Automatically Detect and Import Modules/Libraries
+  * Automatically Detect and Install Dependencies
+* **Jupyter Integration**
+  * 
 
 Click on the link below to download our demonstration script written in Python, which you can open in neuron. It takes you step by step on how to use all of the features shown in the video above from the very basic features to the more complex ones:
 
