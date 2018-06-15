@@ -7,5 +7,5 @@ The user guide for neuron is summarised nicely in the demonstration video below.
 * Jupyter Integration
 
 
-[![Demonstration Video](https://gifs.com/gif/neuron-1-0-for-visual-studio-code-feature-highlights-L8pzpw)](https://www.youtube.com/watch?v=amuV0z9eVg4)
+[![Demonstration Video](https://j.gifs.com/L8pzpw.gif)](https://www.youtube.com/watch?v=amuV0z9eVg4)
 
