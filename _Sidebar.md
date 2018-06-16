@@ -8,7 +8,10 @@
    * [Design Approach](https://github.com/lorenzo2897/vscode-ipe/wiki/Design-Approach)
    * [Project Timeline](https://github.com/lorenzo2897/vscode-ipe/wiki/Project-Timeline)
    * [Version History](https://github.com/lorenzo2897/vscode-ipe/releases)
-* [**Customer Feedback**](https://github.com/lorenzo2897/vscode-ipe/wiki/Customer-Feedback)
+* **User Feedback**
+  * Survey Results 
+  * User Suggestions
+  * General Comments
 * **Social Responsibility**
    * [Report of Ethical Consequences](https://github.com/lorenzo2897/vscode-ipe/wiki/Report-of-Ethical-Consequences) 
    * [Sustainability Report](https://github.com/lorenzo2897/vscode-ipe/wiki/Sustainability-Report)
