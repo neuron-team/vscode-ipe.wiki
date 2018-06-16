@@ -30,7 +30,7 @@
      * [Client Meeting 1](https://github.com/lorenzo2897/vscode-ipe/wiki/Client-Meeting-1) 
      * [Client Meeting 2](https://github.com/lorenzo2897/vscode-ipe/wiki/Client-Meeting-2)
      * [Client Meeting 3](https://github.com/lorenzo2897/vscode-ipe/wiki/Client-Meeting-3)
-     * Client Meeting 4
+     * [Client Meeting 4](https://github.com/lorenzo2897/vscode-ipe/wiki/Client-Meeting-4)
      * Client Meeting 5
    * _Progress Reports for Supervisor_
      * [Progress Report 1](https://github.com/lorenzo2897/vscode-ipe/wiki/Progress-Report-1)
