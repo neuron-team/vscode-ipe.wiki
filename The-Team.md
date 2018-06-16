@@ -1,8 +1,8 @@
+***
 ![](https://github.com/RajanPatel97/neuron/blob/master/Images/IMG_20180614_150206718_HDR.jpg?s=100)
 _Hackbooth Presentation, Imperial College London, June 14th 2018_
 ***
 ## Team Members
-***
 
 ### Louis Kueh
 
