@@ -8,7 +8,6 @@
    * [Design Approach](https://github.com/lorenzo2897/vscode-ipe/wiki/Design-Approach)
    * [Project Timeline](https://github.com/lorenzo2897/vscode-ipe/wiki/Project-Timeline)
    * [Version History](https://github.com/lorenzo2897/vscode-ipe/releases)
-   * **Future Work**
 * **User Feedback**
   * Survey Results 
   * User Suggestions
@@ -16,6 +15,7 @@
 * **Social Responsibility**
    * [Report of Ethical Consequences](https://github.com/lorenzo2897/vscode-ipe/wiki/Report-of-Ethical-Consequences) 
    * [Sustainability Report](https://github.com/lorenzo2897/vscode-ipe/wiki/Sustainability-Report)
+* **Conclusions & Future Work**
 * **Meetings**
    * _Team Meeting Minutes_
      * [Week 1](https://github.com/lorenzo2897/vscode-ipe/wiki/Week-1-Team-Meeting-Minutes)
