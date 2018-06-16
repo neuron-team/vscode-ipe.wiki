@@ -3,11 +3,12 @@
 * [**Installation Instructions**](https://github.com/lorenzo2897/vscode-ipe/wiki/Installation-Instructions)
 * [**User Guide**](https://github.com/lorenzo2897/vscode-ipe/wiki/User-Guide)
 * [**Source Code**](https://github.com/lorenzo2897/vscode-ipe)
-* **Design Lifecycle**
+* **Project Strategy**
    * [Design Specification](https://github.com/lorenzo2897/vscode-ipe/wiki/Design-Specification)
    * [Design Approach](https://github.com/lorenzo2897/vscode-ipe/wiki/Design-Approach)
    * [Project Timeline](https://github.com/lorenzo2897/vscode-ipe/wiki/Project-Timeline)
    * [Version History](https://github.com/lorenzo2897/vscode-ipe/releases)
+   * **Future Work**
 * **User Feedback**
   * Survey Results 
   * User Suggestions
