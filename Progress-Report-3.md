@@ -1,3 +1,4 @@
+# Progress Report 3 (Weeks 5-6)
 ### Summary
 Following from the last progress report there has been 10 team meetings and 2 client meetings, hence in this report we have summarised key milestones and feedback we have received from Microsoft.
 ### Milestones
