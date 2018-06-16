@@ -1,1 +1,1 @@
-Project Timeline
+![](https://github.com/RajanPatel97/neuron/blob/master/Images/Project%20Timeline.png)
