@@ -5,6 +5,8 @@ Validate a UX concept for a data scientist workflow in VS Code. This concept ble
  
 Here’s a link to the interactive figma powered prototype so you can try it for yourself:
 
+***
+
 ### Venkata Vemulapalli, Alaska Airlines
 
 ***
@@ -90,6 +92,8 @@ Here’s a link to the interactive figma powered prototype so you can try it for
  
 **5. Other comments that could be incorporated into future questions:**
 
+***
+
 ### Tak Mack, Alaska Airlines
 
 ***
@@ -101,86 +105,90 @@ Here’s a link to the interactive figma powered prototype so you can try it for
  
 ## Hypotheses Validated:
  
-1.       Interactively running a selection of code is intuitive YES
-2.       Interactively running the current line of code is intuitive YES
-3.       Popping the output cell into its own browser tab is intuitive YES
-4.       Popping the output cell into its own browser tab is useful YES
-5.       Rearranging the output cell using the arrow buttons is intuitive YES
-6.       Deleting the output cell using the x button is intuitive YES
-7.       Rearranging / cleaning up the output window contents is useful YES
-8.       Export to Jupyter function is useful YES
-9.       This is an interactive experience that the user wants YES
+1.       Interactively running a selection of code is intuitive - YES
+2.       Interactively running the current line of code is intuitive - YES
+3.       Popping the output cell into its own browser tab is intuitive - YES
+4.       Popping the output cell into its own browser tab is useful - YES
+5.       Rearranging the output cell using the arrow buttons is intuitive - YES
+6.       Deleting the output cell using the x button is intuitive - YES
+7.       Rearranging / cleaning up the output window contents is useful - YES
+8.       Export to Jupyter function is useful - YES
+9.       This is an interactive experience that the user wants - YES
  
 ## Workflow Questions:
  
-1.	Can you describe what your role is in your day job?
-•	Tak works at Alaska Airlines. He came over as part of the Virgin merger. He works as a Data Scientist, and he’s leading the transition to the cloud for his team.
-•	In his IC work, he’s mostly managing projects and getting data “through an FAA service”. Previously he worked at textbook rental company Cheqq, creating demand forecasting models.
-•	An example modeling scenario they recently were working on was figuring out how many bags they should ticket at the gate so they don’t overflow the plane’s capacity
-•	The models that they create are mostly classic models (e.g., random forest) but they also use neural nets as well
-•	He thinks that it’s easy to switch between different model algorithms (“everything is just a package”)
-•	When asked about what he prefers, he echoed the concern neural nets are hard to explain and that classic models are easier to explain to stakeholders
-•	He likes Jupyter for its ability to experiment / explore, but doesn’t like it because it’s harder to understand code as a sequence of chunks
-•	They use DSVM today for some of their scenarios. He would like to use Azure Notebooks to access databases. Others on his team have tried / used Azure Notebooks.
-•	Database access is key – they have both a SQL Server and an Informix(!) database that they access from Azure via Express Route
-•	They are also building out an Azure Data Lake solution today as well.
+**1. Can you describe what your role is in your day job?**
+* Tak works at Alaska Airlines. He came over as part of the Virgin merger. He works as a Data Scientist, and he’s leading the transition to the cloud for his team.
+* In his IC work, he’s mostly managing projects and getting data “through an FAA service”. Previously he worked at textbook rental company Cheqq, creating demand forecasting models.
+* An example modeling scenario they recently were working on was figuring out how many bags they should ticket at the gate so they don’t overflow the plane’s capacity
+* The models that they create are mostly classic models (e.g., random forest) but they also use neural nets as well
+* He thinks that it’s easy to switch between different model algorithms (“everything is just a package”)
+* When asked about what he prefers, he echoed the concern neural nets are hard to explain and that classic models are easier to explain to stakeholders
+* He likes Jupyter for its ability to experiment / explore, but doesn’t like it because it’s harder to understand code as a sequence of chunks
+* They use DSVM today for some of their scenarios. He would like to use Azure Notebooks to access databases. Others on his team have tried / used Azure Notebooks.
+* Database access is key – they have both a SQL Server and an Informix(!) database that they access from Azure via Express Route
+* They are also building out an Azure Data Lake solution today as well.
  
-2.	What programming languages do you use for Data Science?
-o	He says that SQL is his primary language (that is how you get the data).
-o	They use Python for analysis, even though he prefers R. He sees that R usage is increasing over time on his team.
+**2. What programming languages do you use for Data Science?**
+* He says that SQL is his primary language (that is how you get the data).
+* They use Python for analysis, even though he prefers R. He sees that R usage is increasing over time on his team.
  
-3.	What tools do you use in your Python work?
-o	Uses Jupyter notebooks for testing code “chunk by chunk”
-o	He doesn’t use Python everyday so appreciates the interactive execution mode of Jupyter
-o	Uses Sublime as an editor for his Python work + a console
-o	He uses RStudio for his R work
+**3. What tools do you use in your Python work?**
+* Uses Jupyter notebooks for testing code “chunk by chunk”
+* He doesn’t use Python everyday so appreciates the interactive execution mode of Jupyter
+* Uses Sublime as an editor for his Python work + a console
+* He uses RStudio for his R work
  
-4.	Looking at the concept, how would you execute the first line of code?
-o	Highlight and run
+**4. Looking at the concept, how would you execute the first line of code?**
+* Highlight and run
  
-5.	Show what the concept looks like with the window showing up in the right hand pane. What do you think of this solution?
-o	He likes this approach over Jupyter, since everything needs to be separated into cells to run – here he can select just what he wants to run
+**5. Show what the concept looks like with the window showing up in the right hand pane. What do you think of this solution?**
+* He likes this approach over Jupyter, since everything needs to be separated into cells to run – here he can select just what he wants to run
  
-6.	Now imagine that you have many output cells created on the right hand pane. How would you figure out what code was run to generate the output?
-o	Click on the chevron
+**6. Now imagine that you have many output cells created on the right hand pane. How would you figure out what code was run to generate the output?**
+* Click on the chevron
  
-7.	How imagine running the plotly code on left. How would you execute lines 3-11 in the editor pane?
-o	Select and run
+**7. How imagine running the plotly code on left. How would you execute lines 3-11 in the editor pane?**
+* Select and run
  
-8.	Show what the concept looks like after running the plotly code. What do you think of this solution?
-o	Feels it is intuitive
-o	Suggestion: would like to have an arrow to the left to move code back into the editor window
+**8. Show what the concept looks like after running the plotly code. What do you think of this solution?**
+* Feels it is intuitive
+* Suggestion: would like to have an arrow to the left to move code back into the editor window
  
-9.	Now imagine that you wanted to compare two output cells in the right hand window, but they were separated by quite a vertical distance (so you would need to scroll up and down to compare)
-o	I led the witness here by asking what he thought the arrow to the top right did, but the result wasn’t surprising to him
+**9. Now imagine that you wanted to compare two output cells in the right hand window, but they were separated by quite a vertical distance (so you would need to scroll up and down to compare)**
+* I led the witness here by asking what he thought the arrow to the top right did, but the result wasn’t surprising to him
  
-10.	After doing work for a while, the right hand side now has a lot of output. How would you clean things up to tell a better story?
-o	“x” button to delete cells
-o	I led the witness here by asking him what he thought the up and down arrows did
+**10. After doing work for a while, the right hand side now has a lot of output. How would you clean things up to tell a better story?**
+* “x” button to delete cells
+* I led the witness here by asking him what he thought the up and down 	rrows did
  
-11.	Now that you have the right hand window cleaned up, how would you share your work with others?
-o	Export to Jupyter button – felt it would give him the best of the Sublime experience with Jupyter
+**11. Now that you have the right hand window cleaned up, how would you share your work with others?**
+* Export to Jupyter button – felt it would give him the best of the Sublime experience with Jupyter
+
+***
  
-Richard Sharp, Starbucks
+### Richard Sharp, Starbucks
+
+***
  
-Top Takeaways
+## Top Takeaways
 1.	He would definitely try the experience, but he feels it needs to be a significant improvement on how he works today to switch
 2.	Has a local / remote workflow, and provided valuable insights into how he does this
 3.	Valuable insights into differentiating between exploration in Jupyter and creating an artifact that survives him using PyCharm
  
-Hypotheses Validated:
+## Hypotheses Validated:
  
-1.      Interactively running a selection of code is intuitive YES
-2.      Interactively running the current line of code is intuitive YES
-3.      Popping the output cell into its own browser tab is intuitive YES
-4.      Popping the output cell into its own browser tab is useful YES
-5.      Rearranging the output cell using the arrow buttons is intuitive YES
-6.      Deleting the output cell using the x button is intuitive YES
-7.      Rearranging / cleaning up the output window contents is useful YES
-8.      Export to Jupyter function is useful YES
-9.      This is an interactive experience that the user wants YES
+1.      Interactively running a selection of code is intuitive - YES
+2.      Interactively running the current line of code is intuitive - YES
+3.      Popping the output cell into its own browser tab is intuitive - YES
+4.      Popping the output cell into its own browser tab is useful - YES
+5.      Rearranging the output cell using the arrow buttons is intuitive - YES
+6.      Deleting the output cell using the x button is intuitive - YES
+7.      Rearranging / cleaning up the output window contents is useful - YES
+8.      Export to Jupyter function is useful - YES
+9.      This is an interactive experience that the user wants - YES
  
-Workflow Questions:
+## Workflow Questions:
  
 1.	Can you describe what your role is in your day job?
 o	Works as a Data Scientist in the marketing department at Starbucks
