@@ -307,7 +307,7 @@ Here’s a link to the interactive figma powered prototype so you can try it for
 
 ***
 
-Rob Ringham, Avanade
+# Rob Ringham, Avanade
 
 ***
 
@@ -317,122 +317,119 @@ Rob Ringham, Avanade
 2. He prefers IDEs, and he sees this as a great step towards giving him the best of an IDE and a Jupyter experience.
 3. There is a small amount of confusion around whether the right-hand window is fully interactive or not. That was removed when I described it as a History window. Perhaps calling it that might remove the confusion.
  
-**Hypotheses Validated:**
+## Hypotheses Validated:
+1.       Interactively running a selection of code is intuitive - YES
+2.       Interactively running the current line of code is intuitive - YES
+3.       Popping the output cell into its own browser tab is intuitive - YES
+4.       Popping the output cell into its own browser tab is useful - YES
+5.       Rearranging the output cell using the arrow buttons is intuitive - NO
+6.       Deleting the output cell using the x button is intuitive - YES
+7.       Rearranging / cleaning up the output window contents is useful - YES
+8.       Export to Jupyter function is useful - YES
+9.       This is an interactive experience that the user wants - YES
  
-1.       Interactively running a selection of code is intuitive YES
-2.       Interactively running the current line of code is intuitive YES
-3.       Popping the output cell into its own browser tab is intuitive YES
-4.       Popping the output cell into its own browser tab is useful YES
-5.       Rearranging the output cell using the arrow buttons is intuitive NO
-6.       Deleting the output cell using the x button is intuitive YES
-7.       Rearranging / cleaning up the output window contents is useful YES
-8.       Export to Jupyter function is useful YES
-9.       This is an interactive experience that the user wants YES
- 
-Workflow Questions:
- 
-1.	Can you describe what your role is in your day job?
-o	Works on the Avanade AI incubation team
-o	Specializes in the MSFT AI stack – he uses: cognitive services, toolkit, pytorch / tensorflow is key, azure ml, azure data lake
-o	Focused on DL and computer vision, NLP now as well (via LSTMs with Tensorflow/CNTK)
-o	Workflow is mostly done through AML workbench with Jupyter notebook training with DSVMs with GPUs behind them
-o	Thinks of himself as an applied Data Scientist
-o	Wasn't classically trained as a DS or statistics
-o	Has learned on his own traditional AI as well as software engineering / architecture
-o	One task is to turn research papers into ideas for clients. We talked about Karpathy's unreasonable effectiveness of RNNs as an example of this
- 
-2.	What programming languages do you use for Data Science?
-o	Python for DS
-o	Did R, but no R in last year and a half
-o	Dev work: Has built a bot in C# that calls his Python web services
-o	Dev work: Models deployed behind flask on Ubuntu + nginx
- 
-3.	What tools do you use in your Python work?
-o	Uses a Jupyter notebook for exploration / training
-o	Uses VS Code for editing Python files
-o	Hasn’t used VS in a long time
-o	His desktop right now: 3 windows open
-                                                               i.      Jupyter notebook where he is training a model from a CSV file
-                                                             ii.      VS Code window with a local Python Flask service that sits in front of the model
-                                                           iii.      VS Code window that has a Python script that “benchmarks” (sees how accurate the model is as opposed to performance) his model
-o	Unprompted: hoping that we are going to discuss Jupyter in VS Code today
- 
-4.	Looking at the concept, how would you execute the first line of code?
-o	Right click on line and run it via either a context menu or a keyboard shortcut
-o	He thinks that this line could be like an input cell in a notebook
-o	Thinks the output sandwiched between line 1 and 2, much like what see in Jupyter notebooks
- 
-5.	Show what the concept looks like with the window showing up in the right hand pane. What do you think of this solution?
-o	He likes it – it reminds him of LightTable
-o	Suggestion: highlight and auto-scroll to the code that generated the output.
-                                                               i.      This is something that he asked about a few times – so in his case he is wondering whether there can be an association between the output pane and the code in the editor buffer.
-o	Unprompted: saw the export to Jupyter button and likes that as a way to get a full Jupyter experience
-o	Unprompted: was wondering if we could right click and define markdown cells on the right hand side as well to “add documentation”
- 
-6.	Now imagine that you have many output cells created on the right hand pane. How would you figure out what code was run to generate the output?
-o	Talked about lines between code cells in right and code in the editor buffer first
-o	Needed prompting to see the chevron that hides / reveals code
-o	Once he saw that, he was comfortable with that as a solution for seeing the code that generated the output
- 
-7.	How imagine running the plotly code on left. How would you execute lines 3-11 in the editor pane?
-o	He proposed many options:
-                                                               i.      Step forward through lines to run it
-                                                             ii.      Select lines 3-11 and run a keyboard shortcut
-                                                           iii.      Run until a breakpoint
-                                                           iv.      Run chunks of code that are separated by blank lines
-o	He talked about his frustration with the lack of debugging support in Jupyter
-                                                               i.      Would like to run line by line in addition to chunks
-                                                             ii.      Most often, he would run chunks of code
-                                                           iii.      Would like both!
- 
-8.	Show what the concept looks like after running the plotly code. What do you think of this solution?
-o	Expected to see output in the right window, like before. Liked the experience.
-o	Asked: can you step through the code on the right hand side?
-o	Suggested: Run to the cell to reproduce the output in that cell
- 
-9.	Now imagine that you wanted to compare two output cells in the right hand window, but they were separated by quite a vertical distance (so you would need to scroll up and down to compare)
-o	First suggested that the arrow pointing up and right could be used to pin a cell in place
-o	When shown that the concept pops out the window, he said he would have liked to see the window inside of the VS Code frame
-o	After he thought about it, he came back with how he felt that this did solve the problem of comparing two different plots
-o	Suggestion: the popout window could be an “accumulator” that would accumulate plots pinned to it. This is an interesting suggestion to consider …
- 
-10.	After doing work for a while, the right hand side now has a lot of output. How would you clean things up to tell a better story?
-o	Unprompted: thought that the up/down arrows would let him cycle forward and back on the history of a cell. Clearly he’s still thinking that a cell is bound to a specific region of code on the left hand side.
-o	Suggested that “x” could be used to remove a cell.
-o	I explained that the Jupyter analogy, and he realized that the up/down arrows could be used to move the cells around in the history.
- 
-11.	Now that you have the right hand window cleaned up, how would you share your work with others?
-o	Immediately saw how the Export to Jupyter button would enable this scenario. Was looking forward to this.
- 
-Solution Feedback Questions:
- 
-1.	What are your impressions of this concept? (Keep the question open ended and general at first, so they talk about whatever’s top of mind for them after seeing the concept.)
-o	Loves the concept - will use this today if he could
-o	Editor experience - would like to see an experience from right to left - a line of some sort
- 
-2.	Who else is this concept relevant to? (Maybe they’re not the best user for it, but their teammate is.)
-•People who are doing data science
-•People who are doing applied data science
-•More tuned towards a notebook experience
- 
-3.	What products, services, or technologies do you use in place of this concept?
-Described his current desktop with 3 windows open:
-	1 is a notebook where he is training a model from a CSV
-	2 is a VS code window with a local python flask service that is in front of the model (thing that gens the CSV)
-	3 is a VS code window that has a Python script that calls the flask service that runs his "benchmark" –
-•	Thinks he can use just this one tool for all of these jobs – can eliminate ALT+TAB.
-•	Suggestion: Wants an experimentation tab (how group foo.py and its output)
- 
-4.	What do the competitor offerings for this concept do a particularly good/poor job at?
-o	PyCharm was too far from this experience
-o	VS Code is good for many languages vs. PyCharm being focused for just 1 language
-o	Loves the extensions available for VS Code. Example: extension for rainbow columns in CSV files in VS Code - super extensibility
-o	He left Atom and others and went to VS Code
-o	Spends half time working on Windows/Mac - cross platform was key
- 
-5.	Other comments that could be incorporated into future questions:
-o	Sees the power of the tool because it combines all IDE features, e.g., debugging, linting, IntelliSense, refactoring, search and replace etc. with a notebook story
-o	Suggestion: adding Tensorboard diagnostic tooling would be great as well
-o	Thinks that the figma prototype UX would be better if it showed the typing experience as well
+## Workflow Questions:
 
+**1. Can you describe what your role is in your day job?**
+Works on the Avanade AI incubation team
+* Specializes in the MSFT AI stack – he uses: cognitive services, toolkit, pytorch / tensorflow is key, azure ml, azure data lake
+* Focused on DL and computer vision, NLP now as well (via LSTMs with Tensorflow/CNTK)
+* Workflow is mostly done through AML workbench with Jupyter notebook training with DSVMs with GPUs behind them
+* Thinks of himself as an applied Data Scientist
+* Wasn't classically trained as a DS or statistics
+* Has learned on his own traditional AI as well as software engineering / architecture
+* One task is to turn research papers into ideas for clients. We talked about Karpathy's unreasonable effectiveness of RNNs as an example of this
+ 
+**2. What programming languages do you use for Data Science?**
+* Python for DS
+* Did R, but no R in last year and a half
+* Dev work: Has built a bot in C# that calls his Python web services
+* Dev work: Models deployed behind flask on Ubuntu + nginx
+ 
+**3. What tools do you use in your Python work?**
+* Uses a Jupyter notebook for exploration / training
+* Uses VS Code for editing Python files
+* Hasn’t used VS in a long time
+* His desktop right now: 3 windows open
+  * Jupyter notebook where he is training a model from a CSV file
+  * VS Code window with a local Python Flask service that sits in front of the model
+  * VS Code window that has a Python script that “benchmarks” (sees how accurate the model is as opposed to performance) his model
+* Unprompted: hoping that we are going to discuss Jupyter in VS Code today
 
+**4. Looking at the concept, how would you execute the first line of code?**
+* Right click on line and run it via either a context menu or a keyboard shortcut
+* He thinks that this line could be like an input cell in a notebook
+* Thinks the output sandwiched between line 1 and 2, much like what see in Jupyter notebooks 
+
+**5.Show what the concept looks like with the window showing up in the right hand pane. What do you think of this solution?**
+* He likes it – it reminds him of LightTable
+* Suggestion: highlight and auto-scroll to the code that generated the output.
+  * This is something that he asked about a few times – so in his case he is wondering whether there can be an association between the output pane and the code in the editor buffer.
+* Unprompted: saw the export to Jupyter button and likes that as a way to get a full Jupyter experience
+* Unprompted: was wondering if we could right click and define markdown cells on the right hand side as well to “add documentation”
+ 
+**6. Now imagine that you have many output cells created on the right hand pane. How would you figure out what code was run to generate the output?**
+* Talked about lines between code cells in right and code in the editor buffer first
+* Needed prompting to see the chevron that hides / reveals code
+* Once he saw that, he was comfortable with that as a solution for seeing the code that generated the output 
+
+**7. How imagine running the plotly code on left. How would you execute lines 3-11 in the editor pane?**
+* He proposed many options:
+   * Step forward through lines to run it
+   * Select lines 3-11 and run a keyboard shortcut
+   * Run until a breakpoint
+   * Run chunks of code that are separated by blank lines
+* He talked about his frustration with the lack of debugging support in Jupyter
+   * Would like to run line by line in addition to chunks
+   * Most often, he would run chunks of code
+   * Would like both!
+ 
+**8. Show what the concept looks like after running the plotly code. What do you think of this solution?**
+* Expected to see output in the right window, like before. Liked the experience.
+* Asked: can you step through the code on the right hand side?
+* Suggested: Run to the cell to reproduce the output in that cell
+ 
+**9. Now imagine that you wanted to compare two output cells in the right hand window, but they were separated by quite a vertical distance (so you would need to scroll up and down to compare)**
+* First suggested that the arrow pointing up and right could be used to pin a cell in place
+* When shown that the concept pops out the window, he said he would have liked to see the window inside of the VS Code frame
+* After he thought about it, he came back with how he felt that this did solve the problem of comparing two different plots
+* Suggestion: the popout window could be an “accumulator” that would accumulate plots pinned to it. This is an interesting suggestion to consider …
+ 
+**10. After doing work for a while, the right hand side now has a lot of output. How would you clean things up to tell a better story?**
+* Unprompted: thought that the up/down arrows would let him cycle forward and back on the history of a cell. Clearly he’s still thinking that a cell is bound to a specific region of code on the left hand side.
+* Suggested that “x” could be used to remove a cell.
+* I explained that the Jupyter analogy, and he realized that the up/down arrows could be used to move the cells around in the history.
+ 
+**11. Now that you have the right hand window cleaned up, how would you share your work with others?**
+* Immediately saw how the Export to Jupyter button would enable this scenario. Was looking forward to this.
+ 
+## Solution Feedback Questions:
+ 
+**1. What are your impressions of this concept? (Keep the question open ended and general at first, so they talk about whatever’s top of mind for them after seeing the concept.)**
+* Loves the concept - will use this today if he could
+* Editor experience - would like to see an experience from right to left - a line of some sort
+ 
+**2. Who else is this concept relevant to? (Maybe they’re not the best user for it, but their teammate is.)**
+* People who are doing data science
+* People who are doing applied data science
+* More tuned towards a notebook experience
+ 
+**3. What products, services, or technologies do you use in place of this concept?**
+* Described his current desktop with 3 windows open:
+  * is a notebook where he is training a model from a CSV
+  * is a VS code window with a local python flask service that is in front of the model (thing that gens the CSV)
+  * is a VS code window that has a Python script that calls the flask service that runs his "benchmark" –
+* Thinks he can use just this one tool for all of these jobs – can eliminate ALT+TAB.
+* Suggestion: Wants an experimentation tab (how group foo.py and its output)
+ 
+**4. What do the competitor offerings for this concept do a particularly good/poor job at?**
+* PyCharm was too far from this experience
+* VS Code is good for many languages vs. PyCharm being focused for just 1 language
+* Loves the extensions available for VS Code. Example: extension for rainbow columns in CSV files in VS Code - super extensibility
+* He left Atom and others and went to VS Code
+* Spends half time working on Windows/Mac - cross platform was key
+ 
+**5. Other comments that could be incorporated into future questions:**
+* Sees the power of the tool because it combines all IDE features, e.g., debugging, linting, IntelliSense, refactoring, search and replace etc. with a notebook story
+* Suggestion: adding Tensorboard diagnostic tooling would be great as well
+* Thinks that the figma prototype UX would be better if it showed the typing experience as well
