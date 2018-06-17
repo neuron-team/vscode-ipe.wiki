@@ -307,7 +307,7 @@ Here’s a link to the interactive figma powered prototype so you can try it for
 
 ***
 
-# Rob Ringham, Avanade
+### Rob Ringham, Avanade
 
 ***
 
