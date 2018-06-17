@@ -40,6 +40,7 @@
 * **Promotional Material**
    * [Leaflet](https://github.com/lorenzo2897/vscode-ipe/wiki/Leaflet)
    * [Hackbooth Poster](https://github.com/lorenzo2897/vscode-ipe/wiki/Hackbooth-Poster)
+   * [Demonstration Video](https://www.youtube.com/watch?v=amuV0z9eVg4) 
 * [**The Team**](https://github.com/lorenzo2897/vscode-ipe/wiki/The-Team)
 * [**Licences**](https://github.com/lorenzo2897/vscode-ipe/wiki/Licences)
 * [**Acknowledgements**](https://github.com/lorenzo2897/vscode-ipe/wiki/Acknowledgements)
