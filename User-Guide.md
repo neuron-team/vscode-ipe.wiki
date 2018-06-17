@@ -39,3 +39,9 @@ Click on the link below to download our demonstration script written in Python, 
 
 [Python Demonstration Script](https://github.com/lorenzo2897/vscode-ipe/blob/master/test/demo.py)
 
+The following folders contain example scripts in Python and R to help you get started:
+
+[Python Examples](https://github.com/lorenzo2897/vscode-ipe/tree/master/test/samples-python)
+
+[R Examples](https://github.com/lorenzo2897/vscode-ipe/tree/master/test/samples-r)
+
