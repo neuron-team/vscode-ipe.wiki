@@ -12,7 +12,7 @@
   * [Preliminary Survey Results](https://github.com/lorenzo2897/vscode-ipe/wiki/Preliminary-Survey-Results)
   * [User Survey Results](https://github.com/lorenzo2897/vscode-ipe/wiki/User-Survey-Results) 
   * [User Suggestions](https://github.com/lorenzo2897/vscode-ipe/wiki/User-Suggestions)
-  * [User Reviews](https://github.com/lorenzo2897/vscode-ipe/wiki/User-Reviews
+  * [User Reviews](https://github.com/lorenzo2897/vscode-ipe/wiki/User-Reviews)
 * **Social Responsibility**
    * [Report of Ethical Consequences](https://github.com/lorenzo2897/vscode-ipe/wiki/Report-of-Ethical-Consequences) 
    * [Sustainability Report](https://github.com/lorenzo2897/vscode-ipe/wiki/Sustainability-Report)
