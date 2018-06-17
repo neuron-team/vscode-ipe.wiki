@@ -5,14 +5,15 @@ Validate a UX concept for a data scientist workflow in VS Code. This concept ble
  
 Here’s a link to the interactive figma powered prototype so you can try it for yourself:
 
-###  
 ### Venkata Vemulapalli, Alaska Airlines
- 
-Top Takeaways
+
+***
+
+## Top Takeaways
 1.	He liked the concept – he was able to quickly understand its relationship to Jupyter Notebooks. In fact, he wanted it to be more like Jupyter Notebooks.
 2.	He is training to become a data scientist – we should keep an eye out for developers turned data scientists to see if there are opportunities to build tools that are more natural and familiar to data scientists with a developer background.
  
-Hypotheses Validated:
+## Hypotheses Validated:
  
 1.       Interactively running a selection of code is intuitive - YES
 2.       Interactively running the current line of code is intuitive - YES
@@ -24,79 +25,81 @@ Hypotheses Validated:
 8.       Export to Jupyter function is useful - YES
 9.       This is an interactive experience that the user wants - YES
  
-Workflow Questions:
+## Workflow Questions:
  
-1. Can you describe what your role is in your day job?
+**1. Can you describe what your role is in your day job?**
 * Works as a developer at Alaska Airlines
 * Primarily data engineering tasks – working with Spark and Cosmos DB, Azure Data Lake
 * Working on use case to get on-premise implementations of these setup
 * Early adopter of Azure ML Workbench
 * Taking a data science certification at UW
  
-2. What programming languages do you use for Data Science?
+**2. What programming languages do you use for Data Science?**
 * Uses Python as his primary data engineering language, and in his data science course at UW
  
-3. What tools do you use in your Python work?
+**3. What tools do you use in your Python work?**
 * Jupyter
 * Converts his Jupyter notebooks to Python scripts to run and uses PyCharm for that
 * Azure ML Workbench
  
-4. Looking at the concept, how would you execute the first line of code?
+**4. Looking at the concept, how would you execute the first line of code?**
 * Highlight and run
  
-5. Show what the concept looks like with the window showing up in the right hand pane. What do you think of this solution?
+**5. Show what the concept looks like with the window showing up in the right hand pane. What do you think of this solution?**
 * He likes this approach over Jupyter, since everything needs to be separated into cells to run – here he can select just what he wants to run
  
-6. Now imagine that you have many output cells created on the right hand pane. How would you figure out what code was run to generate the output?
+**6. Now imagine that you have many output cells created on the right hand pane. How would you figure out what code was run to generate the output?**
 * Click on the chevron
  
-7. How imagine running the plotly code on left. How would you execute lines 3-11 in the editor pane?
+**7. How imagine running the plotly code on left. How would you execute lines 3-11 in the editor pane?**
 * Select and run
  
-8. Show what the concept looks like after running the plotly code. What do you think of this solution?
+**8. Show what the concept looks like after running the plotly code. What do you think of this solution?**
 * Feels it is intuitive
 * Suggestion: would like to have an arrow to the left to move code back into the editor window
  
-9. Now imagine that you wanted to compare two output cells in the right hand window, but they were separated by quite a vertical distance (so you would need to scroll up and down to compare)
+**9. Now imagine that you wanted to compare two output cells in the right hand window, but they were separated by quite a vertical distance (so you would need to scroll up and down to compare)**
 * I led the witness here by asking what he thought the arrow to the top right did, but the result wasn’t surprising to him
  
-10. After doing work for a while, the right hand side now has a lot of output. How would you clean things up to tell a better story?
+**10. After doing work for a while, the right hand side now has a lot of output. How would you clean things up to tell a better story?**
 * “x” button to delete cells
 * I led the witness here by asking him what he thought the up and down arrows did
  
-11. Now that you have the right hand window cleaned up, how would you share your work with others?
+**11. Now that you have the right hand window cleaned up, how would you share your work with others?**
 * Export to Jupyter button – felt it would give him the best of the Sublime experience with Jupyter
 
-Solution Feedback Questions:
+## Solution Feedback Questions:
  
-1. What are your impressions of this concept?
+**1. What are your impressions of this concept?**
 * Likes the concept
 * Plotting information is more useful
 * Did not know that VS Code had Python support
 * Suggestion: he would like an option to have inputs and outputs on the same screen (much like a pure Jupyter experience)
  
-2. Who else is this concept relevant to? (Maybe they’re not the best user for it, but their teammate is.)
+**2. Who else is this concept relevant to? (Maybe they’re not the best user for it, but their teammate is.)**
 * Developers
 * Business Analysts have basic knowledge of Python
 * Don't have access to build these kinds of reports with knowledge of Python
  
-3. What products, services, or technologies do you use in place of this concept?
+**3. What products, services, or technologies do you use in place of this concept?**
 * Writing Python scripts in Jupyter notebook
 * Could have used this today
  
-4. What do the competitor offerings for this concept do a particularly good/poor job at?
+**4. What do the competitor offerings for this concept do a particularly good/poor job at?**
 * Didn’t know
  
-5. Other comments that could be incorporated into future questions:
+**5. Other comments that could be incorporated into future questions:**
 
-Tak Mack, Alaska Airlines
- 
-Top Takeaways
+### Tak Mack, Alaska Airlines
+
+***
+
+## Top Takeaways
 1.	He likes the concept because it lets him understand his code better. It lets him see all of his code vs. the Jupyter approach where all of the code is “in chunks”.
 2.	He uses Jupyter for exploration and collaboration. He thinks that the export to Jupyter option will make it easier to collaborate with other people.
 3.	He views SQL as his primary language for data science, because that is how you get the data. Python is used for analysis.
  
-Hypotheses Validated:
+## Hypotheses Validated:
  
 1.       Interactively running a selection of code is intuitive YES
 2.       Interactively running the current line of code is intuitive YES
@@ -108,7 +111,7 @@ Hypotheses Validated:
 8.       Export to Jupyter function is useful YES
 9.       This is an interactive experience that the user wants YES
  
-Workflow Questions:
+## Workflow Questions:
  
 1.	Can you describe what your role is in your day job?
 •	Tak works at Alaska Airlines. He came over as part of the Virgin merger. He works as a Data Scientist, and he’s leading the transition to the cloud for his team.
