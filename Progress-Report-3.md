@@ -1,7 +1,7 @@
 # Progress Report 3 (Weeks 5-6)
-### Summary
+## Highlights
 Following from the last progress report there has been 10 team meetings and 2 client meetings, hence in this report we have summarised key milestones and feedback we have received from Microsoft.
-### Milestones
+
 * Created a final working version of the extension and called it neuron 
 * Microsoft said there may be the possibility of working on the extension with them in the near future 
 * Finished and submitted the leaflet deliverable
