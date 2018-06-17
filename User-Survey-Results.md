@@ -1,1 +1,8 @@
-<img src="http://chart.apis.google.com/chart?cht=p3&chs=500x250&chdl=first+legend%7Csecond+legend%7Cthird+legend&chl=first+label%7Csecond+label%7Cthird+label&chco=FF0000|00FFFF|00FF00,6699CC|CC33FF|CCCC33&chtt=My+Google+Chart&chts=000000,24&chd=t:5,10,50|25,35,45" />
+![](https://github.com/RajanPatel97/neuron/blob/master/Images/Survey%20Charts/p1.png)
+![](https://github.com/RajanPatel97/neuron/blob/master/Images/Survey%20Charts/p2.png)
+![](https://github.com/RajanPatel97/neuron/blob/master/Images/Survey%20Charts/p3.png)
+![](https://github.com/RajanPatel97/neuron/blob/master/Images/Survey%20Charts/p4.png)
+![](https://github.com/RajanPatel97/neuron/blob/master/Images/Survey%20Charts/p5.png)
+![](https://github.com/RajanPatel97/neuron/blob/master/Images/Survey%20Charts/p6.png)
+![](https://github.com/RajanPatel97/neuron/blob/master/Images/Survey%20Charts/p7.png)
+![](https://github.com/RajanPatel97/neuron/blob/master/Images/Survey%20Charts/p8.png)
