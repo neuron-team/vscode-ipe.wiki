@@ -15,7 +15,7 @@ Getting Started Quick Links:
 
 * [User Guide](https://github.com/lorenzo2897/vscode-ipe/wiki/User-Guide)
 
-**Introduction**
+**Introduction**  
 The data science industry over the past decade can be attributed to the fast adoption of IoT products and social media sites, resulting in monumental amounts of data. Machine Learning can then be used to find patterns or develop algorithms with this data to improve services, tailor advertising and consumer content along with many other applications.  
 
 **Background**  
