@@ -1,3 +1,6 @@
+# Summary of Client Meeting 4
+## June 13 2018 17:00-17:30
+
 Showed them video they liked it, we would add voice over later if it fits
 Finished stickers will show tomorrow 
 
