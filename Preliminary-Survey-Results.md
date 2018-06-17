@@ -190,130 +190,134 @@ Here’s a link to the interactive figma powered prototype so you can try it for
  
 ## Workflow Questions:
  
-1.	Can you describe what your role is in your day job?
-o	Works as a Data Scientist in the marketing department at Starbucks
-o	Direct relationship marketing (i.e., not broadcast) – send digital offers to customers (e.g., Facebook, Starbucks app, web)
-o	Spends more time doing data engineering than data science
-o	Drives creation of KPIs to drive future direction in personalized advertising
+**1. Can you describe what your role is in your day job?**
+* Works as a Data Scientist in the marketing department at Starbucks
+* Direct relationship marketing (i.e., not broadcast) – send digital offers to customers (e.g., Facebook, Starbucks app, web)
+* Spends more time doing data engineering than data science
+* Drives creation of KPIs to drive future direction in personalized advertising
  
-2.	What programming languages do you use for Data Science?
-o	Python guy at the moment – for last 4 years. Last job was also a Python shop
-o	Works at Starbucks with a bunch of R colleagues, though the predominant language is Python
-o	His R colleagues are classically trained statisticians
-o	His observation is that Python has grown up quickly in the past 5 years and is now mainstream acceptable
+**2. What programming languages do you use for Data Science?**
+* Python guy at the moment – for last 4 years. Last job was also a Python shop
+* Works at Starbucks with a bunch of R colleagues, though the predominant language is Python
+* His R colleagues are classically trained statisticians
+* His observation is that Python has grown up quickly in the past 5 years and is now mainstream acceptable
  
-3.	What tools do you use in your Python work?
-o	Hardware: laptop and 2/3 VMs on a cluster
-o	Jupyter for exploration
-	Installed on HDI cluster head node
-	Connect from browser to Jupyter on that HDI head node
-	Uses it to:
-	Test small chunks of code
-	Play with Spark
-	Visualize data
-	Other ad-hoc interactive stuff
-o	PyCharm for reproducibility
-	Goal is to turn results from Jupyter notebook into a single Python file
-	Likes
-	Great editing experience with autocomplete / syntax highlighting / formatting
-	Enough organization for code at project level (not large projects)
-	Integrates “a bit” with git
-	Maintaining configurations in PyCharm isolated environments
-	Scripts
-	Configurations
-	Environments
-	Versions
-	Cross platform – though he mostly runs on Windows
-	Likes stepping through code in PyCharm would love to have that in Jupyter
-	Debugs code by running interactively until hits a breakpoint. Then copies code and re-runs in Jupyter so he can visualize
-o	Uses git for file transfer between client and server
-	Develop on laptop / VM
-	Pushes to github
-	Pulls code from github
-	Uses it like FTP
-	Make it easy to do this
-o	Suggestion parallel debugging
-	Debug math stuff – please integrate Tensorboard
-	Debug the CS stuff on cluster-  perhaps download locally to visualize?
-	Would like to step through code and see histogram of a variable / array / data structure
-o	Drawbacks of PyCharm
-	Would love a pattern for develop local and deploy / debug on remote
-	Would use a laptop to code against an Azure environment because
-	Data lives there
-	Spark lives there
-	Other dependencies specific to that environment
+**3. What tools do you use in your Python work?**
+* Hardware: laptop and 2/3 VMs on a cluster
+* Jupyter for exploration
+* Installed on HDI cluster head node
+* Connect from browser to Jupyter on that HDI head node
+* Uses it to:
+  * Test small chunks of code
+  * Play with Spark
+  * Visualize data
+  * Other ad-hoc interactive stuff
+  * PyCharm for reproducibility
+  * Goal is to turn results from Jupyter notebook into a single Python file
+* Likes
+  * Great editing experience with autocomplete / syntax highlighting / formatting
+  * Enough organization for code at project level (not large projects)
+  * Integrates “a bit” with git
+  * Maintaining configurations in PyCharm isolated environments
+    * Scripts
+    * Configurations
+    * Environments
+    * Versions
+  * Cross platform – though he mostly runs on Windows
+  * Likes stepping through code in PyCharm would love to have that in Jupyter
+  * Debugs code by running interactively until hits a breakpoint. Then copies code and re-runs in Jupyter so he can visualize
+* Uses git for file transfer between client and server
+  * Develop on laptop / VM
+  * Pushes to github
+  * Pulls code from github
+  * Uses it like FTP
+  * Make it easy to do this
+* Suggestion parallel debugging
+  * Debug math stuff – please integrate Tensorboard
+  * Debug the CS stuff on cluster-  perhaps download locally to visualize?
+  * Would like to step through code and see histogram of a variable / array / data structure
+* Drawbacks of PyCharm
+  * Would love a pattern for develop local and deploy / debug on remote
+  * Would use a laptop to code against an Azure environment because
+    * Data lives there
+    * Spark lives there
+    * Other dependencies specific to that environment
  
-4.	Looking at the concept, how would you execute the first line of code?
-o	Right click on line and hit keyboard shortcut or run command
+**4. Looking at the concept, how would you execute the first line of code?**
+* Right click on line and hit keyboard shortcut or run command
  
-5.	Show what the concept looks like with the window showing up in the right hand pane. What do you think of this solution?
-o	Likes it – is intuitive and what he expected
+**5. Show what the concept looks like with the window showing up in the right hand pane. What do you think of this solution?**
+* Likes it – is intuitive and what he expected
  
-6.	Now imagine that you have many output cells created on the right hand pane. How would you figure out what code was run to generate the output?
-o	Correctly identified the chevron
-o	But also thought that it would provide
-                                                    i.     List of what he imported
-                                                   ii.     List of variables in scope
- 
-7.	How imagine running the plotly code on left. How would you execute lines 3-11 in the editor pane?
-o	Select code and run
- 
-8.	Show what the concept looks like after running the plotly code. What do you think of this solution?
-o	Exactly like what he expected
- 
-9.	Now imagine that you wanted to compare two output cells in the right hand window, but they were separated by quite a vertical distance (so you would need to scroll up and down to compare)
-o	Full disclosure: in this interview, I asked him how he would “pop out” the cell, leading the witness. I have refined this in subsequent interviews and no longer do the leading the of the witness
-o	Identified clicking on the diagonal arrow
-o	Suggestion: make it really easy to send popped out image / cell to his boss
- 
-10.	After doing work for a while, the right hand side now has a lot of output. How would you clean things up to tell a better story?
-o	Identified using arrow up / down to reorder cells just like in Jupyter
-o	Identified clicking on “x” to remove cells
- 
-11.	Now that you have the right hand window cleaned up, how would you share your work with others?
-o	Full disclosure: also led witness here, but given that he immediately saw the connection to Jupyter, clicking on
- 
-Solution Feedback Questions:
- 
-1.	What are your impressions of this concept? (Keep the question open ended and general at first, so they talk about whatever’s top of mind for them after seeing the concept.)
-o	One thing he likes about this solution vs. Jupyter is that everything is not in separate cells. He feels that he can easily just highlight what he wants and run it
-o	Feels that export to Jupyter will make it easier to collaborate with other people
-o	Made the observation that there will be a need to “tidy up” the output (i.e., remove things that are no longer relevant)
-o	He made a suggestion – make it easy to send code from the output back to the input (we didn’t really dig into how to do this, as where the insertion point should be is going to be a problem for most people)
-o	He likes that he can have a clean Python file at the end – by iterating on the code in the editor, he winds up with a file that he can just run to completion.
-o	He made another suggestion while we were talking about interactivity – make it easy to export the current Python environment path – I’ve captured this ask with the VS Code Python team
- 
-2.	Who else is this concept relevant to? (Maybe they’re not the best user for it, but their teammate is.)
-o	Data science colleagues
-o	Decision scientist - data analytics vs. data science
-                                                    i.     Data science creates models
-                                                   ii.     Data analytics - report is the result
-                                                  iii.     There are R users there - they would like R
-                                                  iv.     Also pure SQL people as well
-o	Suggestion: look at DataBricks - click here to plot demo
-o	Starbucks - need pure SQL support
- 
-3.	What products, services, or technologies do you use in place of this concept?
-o	PyCharm, Jupyter, Git
- 
-4.	If this concept were available, how would you use it?
-o	Prototype interactively, and turn the interactive code into a Python script
- 
-5.	What would keep you from using it?
-o	What is Microsoft locking me into? We had a discussion about this, and he realizes that there is no real lock-in here, but the concern is still there
-o	If he couldn't bring his own librarires-and use pip env / virtual environments to manage environments.
-o	If hard to install packages etc. or ard to switch
-o	Communicate with HDI cluster / Spark is needed
+**6. Now imagine that you have many output cells created on the right hand pane. How would you figure out what code was run to generate the output?**
+* Correctly identified the chevron
+* But also thought that it would provide
+  * List of what he imported
+  * List of variables in scope 
 
+**7. How imagine running the plotly code on left. How would you execute lines 3-11 in the editor pane?**
+* Select code and run
+ 
+**8. Show what the concept looks like after running the plotly code. What do you think of this solution?**
+* Exactly like what he expected
+ 
+**9. Now imagine that you wanted to compare two output cells in the right hand window, but they were separated by quite a vertical distance (so you would need to scroll up and down to compare)**
+* Full disclosure: in this interview, I asked him how he would “pop out” the cell, leading the witness. I have refined this in subsequent interviews and no longer do the leading the of the witness
+* Identified clicking on the diagonal arrow
+* Suggestion: make it really easy to send popped out image / cell to his boss
+ 
+**10. After doing work for a while, the right hand side now has a lot of output. How would you clean things up to tell a better story?**
+* Identified using arrow up / down to reorder cells just like in Jupyter
+* Identified clicking on “x” to remove cells
+ 
+**11. Now that you have the right hand window cleaned up, how would you share your work with others?**
+* Full disclosure: also led witness here, but given that he immediately saw the connection to Jupyter, clicking on
+ 
+## Solution Feedback Questions:
+ 
+1. What are your impressions of this concept? (Keep the question open ended and general at first, so they talk about whatever’s top of mind for them after seeing the concept.)
+* One thing he likes about this solution vs. Jupyter is that everything is not in separate cells. He feels that he can easily just highlight what he wants and run it
+* Feels that export to Jupyter will make it easier to collaborate with other people
+* Made the observation that there will be a need to “tidy up” the output (i.e., remove things that are no longer relevant)
+* He made a suggestion – make it easy to send code from the output back to the input (we didn’t really dig into how to do this, as where the insertion point should be is going to be a problem for most people)
+* He likes that he can have a clean Python file at the end – by iterating on the code in the editor, he winds up with a file that he can just run to completion.
+* He made another suggestion while we were talking about interactivity – make it easy to export the current Python environment path – I’ve captured this ask with the VS Code Python team
+ 
+2. Who else is this concept relevant to? (Maybe they’re not the best user for it, but their teammate is.)
+* Data science colleagues
+* Decision scientist - data analytics vs. data science
+  * Data science creates models
+  * Data analytics - report is the result
+  * There are R users there - they would like R
+  * Also pure SQL people as well
+* Suggestion: look at DataBricks - click here to plot demo
+* Starbucks - need pure SQL support
+ 
+3. What products, services, or technologies do you use in place of this concept?
+* PyCharm, Jupyter, Git
+ 
+4. If this concept were available, how would you use it?
+* Prototype interactively, and turn the interactive code into a Python script
+ 
+5. What would keep you from using it?
+* What is Microsoft locking me into? We had a discussion about this, and he realizes that there is no real lock-in here, but the concern is still there
+* If he couldn't bring his own librarires-and use pip env / virtual environments to manage environments.
+* If hard to install packages etc. or ard to switch
+* Communicate with HDI cluster / Spark is needed
+
+***
 
 Rob Ringham, Avanade
+
+***
+
  
-Top Takeaways
-1.	He wants to use this concept right away, and for the most part the concept was intuitive
-2.	He prefers IDEs, and he sees this as a great step towards giving him the best of an IDE and a Jupyter experience.
-3.	There is a small amount of confusion around whether the right-hand window is fully interactive or not. That was removed when I described it as a History window. Perhaps calling it that might remove the confusion.
+## Top Takeaways
+1. He wants to use this concept right away, and for the most part the concept was intuitive
+2. He prefers IDEs, and he sees this as a great step towards giving him the best of an IDE and a Jupyter experience.
+3. There is a small amount of confusion around whether the right-hand window is fully interactive or not. That was removed when I described it as a History window. Perhaps calling it that might remove the confusion.
  
-Hypotheses Validated:
+**Hypotheses Validated:**
  
 1.       Interactively running a selection of code is intuitive YES
 2.       Interactively running the current line of code is intuitive YES
