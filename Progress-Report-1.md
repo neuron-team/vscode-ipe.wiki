@@ -1,5 +1,5 @@
 # Progress Report 1 (Weeks 1-2)
-## Highlights (In Chronological Order)
+## Highlights
 
 * Had first group meeting on April 30th to get acquainted with one another, understand project requirements and assign preliminary roles. Everyone was tasked to getting used to the development environment and framework we chose to utilize (Angular with Typescript). Lorenzo also made proof of concept mock-up sketches for the design of the extension to show to Microsoft.
 
