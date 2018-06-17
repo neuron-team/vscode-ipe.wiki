@@ -18,24 +18,7 @@ Following from the last progress report there has been 10 team meetings and 2 cl
     * optimising memory usage (destroying cards when hidden) frontend
 * Github Repository will be made public for hack booth presentation on June 14th
 * Received 16 responses on end-user survey, which gave very useful feedback for us to tailor our User Interface design and implementation of features. Generally, users were ‘very impressed’ with the product and some preferred it to software environments they currently use, which was very encouraging. 
-### Suggestions from Microsoft (Client Meeting 2)
-* add search output option for users
-* add button for export to jupyter
-* asked about infer card names algorithm; the choice of algorithm was a question included in user survey
-* add 'restart kernel' button if it crashes
-* add 'import jupyter notebook' feature into editor, inject individual cards into a python file
-* load notebook and re-export option - ask the users, could be unprompted in most cases. The general concept - make it easy to edit a .ipynb file in editor and go between jupyter and the extension
-* add ability to have spreadsheets and grid control, not just data frame viewing but manipulations
-* add options for user to disable or enable features
-### Progress since Client Meeting 2
-* Went through new features added in Beta Version
-* Went through fixed issues
-### Suggestions from Microsoft (Client Meeting 3)
-* Talked about suggestions Microsoft have given on GitHub - Most of them have been solved.
-* Bonus video demonstration is still in progress and will be used as a user guide which will be presented at the hack booth presentation
-* Fix the markdown import, a GitHub issue was raised in response. Notebooks.azure have loads of examples for more complicated examples
-* Visualise testing by measuring memory consumption via plot of it over a period of time. They want to see a test that fails if something is changed.
-### General Comments
+### General Comments from Microsoft
 * The extension is something that could be popular in the future like Haskell extension from UCl last year.
 * We can publish this wiki as open for the presentation
 * It may be a possible to continue working on this project in the future with Microsoft
