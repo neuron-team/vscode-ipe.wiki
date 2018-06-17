@@ -18,7 +18,7 @@ Following from the last progress report there has been 10 team meetings and 2 cl
     * optimising memory usage (destroying cards when hidden) frontend
 * Github Repository will be made public for hack booth presentation on June 14th
 * Received 16 responses on end-user survey, which gave very useful feedback for us to tailor our User Interface design and implementation of features. Generally, users were ‘very impressed’ with the product and some preferred it to software environments they currently use, which was very encouraging. 
-Client Meeting 2
+### Client Meeting 2
 Progress since last client meeting
 •	Went through all implemented features on alpha version via screen share on Skype
 •	Fixed a white-space preservation issue regarding line spacing on python card which was working but stopped after a fix. An Issue was raised on GitHub and a unit test was created in response.
@@ -61,8 +61,8 @@ General Comments
 •	We can publish this wiki as open for the presentation
 •	It may be a possible to continue working on this project in the future with Microsoft
 
-Next steps
-•	Finalize preparations for Hackbooth Presentation on June 14th
-•	Start supplementing Documentation with the relevant content we have created on google drive
-•	Start adding to personal portfolio deliverable
-•	Close remaining GitHub Issues for greater enhancements 
+### Next steps
+* Finalize preparations for Hackbooth Presentation on June 14th
+* Start supplementing Documentation with the relevant content we have created on google drive
+* Start adding to personal portfolio deliverable
+* Close remaining GitHub Issues for greater enhancements 
