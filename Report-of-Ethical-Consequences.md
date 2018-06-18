@@ -1,4 +1,3 @@
-# Report of Ethical Consequences
 THIS IS PLACEHOLDER TEXT BELOW
 
 When developing software that is meant to fulfil the requirements of an industrial client and the needs of an end-user there are a few important ethical considerations to take in account. These considerations span from the onset of project development to final end user usage. 
