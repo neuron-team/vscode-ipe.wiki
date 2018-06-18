@@ -1,5 +1,3 @@
-Design Specification
-
 The VS Code IPE extension allows users to combine the experience of using a data science notebook interface with the functionalities of a robust code editor; users can execute code block by block and have both the input code and its output displayed in an output pane. This extension is aimed especially to provide a REPL environment for data scientists in VS Code. Currently, the languages being supported are Python and R. 
 
 (Screenshot of extension)
