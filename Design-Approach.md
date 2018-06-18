@@ -1,5 +1,3 @@
-Design Approach
-
 Why Typescript? Why Angular? Why GitHub? How did we divide the work?
 
 **How to execute the code? Why do these things?** Talk about how the extension is activated? How the kernels are called, how Jupyter is called. When is the kernel started?
