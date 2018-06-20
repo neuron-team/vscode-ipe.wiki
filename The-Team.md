@@ -10,7 +10,7 @@ _Project demonstration, Imperial College London, June 14th 2018_
 [<img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>](https://www.linkedin.com/in/louiskueh/)
 [![GitHub followers](https://img.shields.io/github/followers/jovanhan2.svg?style=social&label=Follow)](https://github.com/jovanhan2)
 
-<img style="float:right;" src="/images/portfolio.png" /> [Personal Portfolio](https://louiskueh.com/oldWebsite/)
+<img style="float:right;" src="images/portfolio.png" /> [Personal Portfolio](https://louiskueh.com/oldWebsite/)
 
 
 ***
@@ -22,7 +22,7 @@ _Project demonstration, Imperial College London, June 14th 2018_
 
 [![GitHub followers](https://img.shields.io/github/followers/ml7715.svg?style=social&label=Follow)](https://github.com/ml7715)
 
-<img style="float:right;" src="/images/portfolio.png" /> [Personal Portfolio](www.facebook.com)
+<img style="float:right;" src="images/portfolio.png" /> [Personal Portfolio](www.facebook.com)
 
 
 ***
@@ -35,7 +35,7 @@ _Project demonstration, Imperial College London, June 14th 2018_
 
 [![GitHub followers](https://img.shields.io/github/followers/szetyng.svg?style=social&label=Follow)](https://github.com/szetyng)
 
-<img style="float:right;" src="/images/portfolio.png" /> [Personal Portfolio](www.facebook.com)
+<img style="float:right;" src="images/portfolio.png" /> [Personal Portfolio](www.facebook.com)
 
 
 ***
@@ -46,7 +46,7 @@ _Project demonstration, Imperial College London, June 14th 2018_
 
 [![GitHub followers](https://img.shields.io/github/followers/RajanPatel97.svg?style=social&label=Follow)](https://github.com/RajanPatel97)
 
-<img style="float:right;" src="/images/portfolio.png" /> [Personal Portfolio](www.facebook.com)
+<img style="float:right;" src="images/portfolio.png" /> [Personal Portfolio](www.facebook.com)
 
 ***
 
@@ -58,7 +58,7 @@ _Project demonstration, Imperial College London, June 14th 2018_
 
 [![GitHub followers](https://img.shields.io/github/followers/LukeyQ1.svg?style=social&label=Follow)](https://github.com/LukeyQ1)
 
-<img style="float:right;" src="/images/portfolio.png" /> [Personal Portfolio](http://louiskueh.com/)
+<img style="float:right;" src="images/portfolio.png" /> [Personal Portfolio](http://louiskueh.com/)
 
 
 ***
@@ -71,7 +71,7 @@ _Project demonstration, Imperial College London, June 14th 2018_
 
 [![GitHub followers](https://img.shields.io/github/followers/lorenzo2897.svg?style=social&label=Follow)](https://github.com/lorenzo2897)
 
-<img style="float:right;" src="/images/portfolio.png">        [Personal website](https://silvestri.io/)
+<img style="float:right;" src="images/portfolio.png"> [Personal website](https://silvestri.io/)
 
 
 ***
@@ -84,6 +84,6 @@ _Project demonstration, Imperial College London, June 14th 2018_
 
 [![GitHub followers](https://img.shields.io/github/followers/kavinwinson.svg?style=social&label=Follow)](https://github.com/kavinwinson)
 
-<img style="float:right;" src="/images/portfolio.png">        [Personal Portfolio](http://louiskueh.com/)
+<img style="float:right;" src="images/portfolio.png"> [Personal Portfolio](http://louiskueh.com/)
 
 ***
