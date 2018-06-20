@@ -1,4 +1,6 @@
-## The User Guide for neuron is summarized succinctly in the Demonstration Video below:
+## Demonstration video
+
+The User Guide for **neuron** is summarised succinctly in the Demonstration Video below.
 ***
 [![Demonstration Video](https://j.gifs.com/9QzNzx.gif)](https://www.youtube.com/watch?v=amuV0z9eVg4)
 ***
