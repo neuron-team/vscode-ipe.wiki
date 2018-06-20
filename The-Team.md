@@ -2,15 +2,15 @@
 ![](https://github.com/RajanPatel97/neuron/blob/master/Images/IMG_20180614_150206718_HDR.jpg?s=100)
 _Project demonstration, Imperial College London, June 14th 2018_
 ***
-## Team Members
+# Team Members
 
-### Louis Kueh &nbsp; [![LinkedIn profile](images/linkedin.png)](https://www.linkedin.com/in/louiskueh/) &nbsp; [![Github profile](images/github.png)](https://louiskueh.com/oldWebsite/) &nbsp; [![Personal portfolio](images/portfolio.png)](https://louiskueh.com/oldWebsite/)
+## Louis Kueh &nbsp; [![LinkedIn profile](images/linkedin.png)](https://www.linkedin.com/in/louiskueh/) &nbsp; [![Github profile](images/github.png)](https://louiskueh.com/oldWebsite/) &nbsp; [![Personal portfolio](images/portfolio.png)](https://louiskueh.com/oldWebsite/)
 
 ![](https://avatars1.githubusercontent.com/u/2521843?s=200&v=4)
 
 ***
 
-### Marco Lavalle
+## Marco Lavalle
 
 ![](https://avatars0.githubusercontent.com/u/17273368?s=200&v=4)
 [<img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>](https://www.linkedin.com/in/marco-lavalle-133742105/)
@@ -23,7 +23,7 @@ _Project demonstration, Imperial College London, June 14th 2018_
 ***
 
 
-### Sze Tyng Lee
+## Sze Tyng Lee
 
 ![](https://avatars1.githubusercontent.com/u/19592005?s=200&v=4)
 [<img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>](https://www.linkedin.com/in/leeszetyng/)
@@ -35,7 +35,7 @@ _Project demonstration, Imperial College London, June 14th 2018_
 
 ***
 
-### Rajan Patel 
+## Rajan Patel 
 ![](https://media.licdn.com/dms/image/C5103AQFX2VCp60P9mg/profile-displayphoto-shrink_200_200/0?e=1532563200&v=beta&t=sqNCzVAvdE1vyG0jV5trQ-1kiyLon7gETsC65KzIazk)
 [<img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>](https://www.linkedin.com/in/rajan-patel-361968123/)
 
@@ -46,7 +46,7 @@ _Project demonstration, Imperial College London, June 14th 2018_
 ***
 
 
-### Luke Quinlan
+## Luke Quinlan
 
 
 <img src="https://media.licdn.com/dms/image/C4D03AQHCipzvhWSjvQ/profile-displayphoto-shrink_800_800/0?e=1532563200&v=beta&t=TDtTicRX4FRgCHp5XWgTB3zGEvkbWTIXy9Ivul9SOoY" width="200" height="200" /> [<img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>](https://www.linkedin.com/in/luke-quinlan/)
@@ -59,7 +59,7 @@ _Project demonstration, Imperial College London, June 14th 2018_
 ***
 
 
-### Lorenzo Silvestri
+## Lorenzo Silvestri
 
 ![](https://avatars2.githubusercontent.com/u/18176711?s=200&v=4)
 [<img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>](https://uk.linkedin.com/in/lorenzo-silvestri-54bb4a138)
@@ -72,7 +72,7 @@ _Project demonstration, Imperial College London, June 14th 2018_
 ***
 
 
-### Kavin Winson
+## Kavin Winson
 
 ![](https://avatars0.githubusercontent.com/u/23655667?s=200&v=4)
 [<img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>](https://www.linkedin.com/in/kavin-winson-13b15113b//)
