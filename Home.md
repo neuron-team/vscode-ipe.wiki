@@ -18,10 +18,10 @@ Getting Started Quick Links:
 The data science industry over the past decade can be attributed to the fast adoption of IoT products and social media sites, resulting in monumental amounts of data. Machine Learning can then be used to find patterns or develop algorithms with this data to improve services, tailor advertising and consumer content along with many other applications.  
 
 **Background**  
-There are an estimated 3 million data scientists in the world today[1] and the demand for these professionals is expected to grow by 39% before 2020[2]. As a result, more sophisticated and powerful development tools are required for data scientists to carry out their work.
+There are an estimated 3 million data scientists in the world today and the demand for these professionals is expected to grow by 39% before 2020. As a result, more sophisticated and powerful development tools are required for data scientists to carry out their work.
 
 **Client & End-User**  
-Microsoft identifies as a ‘developer tools company‘. It currently has a 13% market share in the global cloud computing industry[3] and is the fastest growing company in that sector. 
+Microsoft identifies as a ‘developer tools company‘. It currently has a 13% market share in the global cloud computing industry and is the fastest growing company in that sector. 
 
 Their recent commitment in being ‘all-in’ on open-source software has propelled their presence in developer and professional networks, meaning that they can reach a vast number of end-users, especially data scientists. 
 
