@@ -1,6 +1,6 @@
 ***
 ![](https://github.com/RajanPatel97/neuron/blob/master/Images/IMG_20180614_150206718_HDR.jpg?s=100)
-_Hackbooth Presentation, Imperial College London, June 14th 2018_
+_Project demonstration, Imperial College London, June 14th 2018_
 ***
 ## Team Members
 
@@ -8,7 +8,6 @@ _Hackbooth Presentation, Imperial College London, June 14th 2018_
 
 ![](https://avatars1.githubusercontent.com/u/2521843?s=200&v=4)
 [<img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>](https://www.linkedin.com/in/louiskueh/)
-
 [![GitHub followers](https://img.shields.io/github/followers/jovanhan2.svg?style=social&label=Follow)](https://github.com/jovanhan2)
 
 <img style="float:right;" src=https://cdn3.iconfinder.com/data/icons/security-and-protection/512/idetification_security_identity_card_flat_icon-24.png>        [Personal Portfolio](https://louiskueh.com/oldWebsite/)
@@ -68,7 +67,7 @@ _Hackbooth Presentation, Imperial College London, June 14th 2018_
 ### Lorenzo Silvestri
 
 ![](https://avatars2.githubusercontent.com/u/18176711?s=200&v=4)
-[<img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>](https://www.linkedin.com/in/rajan-patel-361968123/)
+[<img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>](https://uk.linkedin.com/in/lorenzo-silvestri-54bb4a138)
 
 [![GitHub followers](https://img.shields.io/github/followers/lorenzo2897.svg?style=social&label=Follow)](https://github.com/lorenzo2897)
 
