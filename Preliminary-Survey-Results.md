@@ -1,9 +1,7 @@
-# Microsoft Figma Prototype - User Experience Survey
+# Microsoft 'Proof of Concept' Prototype - User Experience Survey
 
 ## Goal
 Validate a UX concept for a data scientist workflow in VS Code. This concept blends the rich editor experience in VS Code with the interactive programming model of Jupyter Notebooks. As the UX experience is neither a pure editor experience nor a pure Jupyter experience, the goal is to get feedback from customers on whether this is an experience that solves real problems that they have in their jobs.
- 
-Here’s a link to the interactive figma powered prototype so you can try it for yourself:
 
 ***
 
