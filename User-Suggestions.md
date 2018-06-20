@@ -1,4 +1,4 @@
-In order to tailor neuron to our users, we constantly asked for suggestions on current and proposed features. User suggestions followed by the corresponding action taken by the team have been highlighted below: 
+In order to tailor the neuron user experience, we constantly asked for suggestions on current and proposed features. User suggestions followed by the corresponding action taken by the team have been highlighted below: 
 
 ## What features of current IDEs/developer tools attracted you to use them?
 
@@ -46,3 +46,5 @@ In order to tailor neuron to our users, we constantly asked for suggestions on c
 **"With a highlight and run feature, the biggest problem would be maintaining context, i.e. not a lot of code can be run in isolation, it would be nice to still have access to previous variables without needing to rerun the required cells"**
 
 **"A big gripe with Jupyter is that the code completion is poor/slow. Integrating Vs code's intelligence would be nice"**
+
+## Action taken by the team as a result of the suggestions above:
