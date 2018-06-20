@@ -1,1 +1,2 @@
-![](https://github.com/RajanPatel97/neuron/blob/master/Images/Project%20Timeline.png)
+[![](https://github.com/RajanPatel97/neuron/blob/master/Images/Project%20Timeline.png)](https://raw.githubusercontent.com/RajanPatel97/neuron/master/Images/Project%20Timeline.png)
+Click the image to enlarge
