@@ -3,6 +3,7 @@
 _Project demonstration, Imperial College London, June 14th 2018_
 ***
 # Team Members
+***
 
 ## Louis Kueh &nbsp; [![LinkedIn profile](images/linkedin.png)](https://www.linkedin.com/in/louiskueh/) &nbsp; [![Github profile](images/github.png)](https://louiskueh.com/oldWebsite/) &nbsp; [![Personal portfolio](images/portfolio.png)](https://louiskueh.com/oldWebsite/)
 
@@ -10,28 +11,15 @@ _Project demonstration, Imperial College London, June 14th 2018_
 
 ***
 
-## Marco Lavalle
+## Marco Lavalle &nbsp; [![LinkedIn profile](images/linkedin.png)](https://www.linkedin.com/in/marco-lavalle-133742105/) &nbsp; [![Github profile](images/github.png)](https://github.com/ml7715) &nbsp; [![Personal portfolio](images/portfolio.png)]()
 
 ![](https://avatars0.githubusercontent.com/u/17273368?s=200&v=4)
-[<img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>](https://www.linkedin.com/in/marco-lavalle-133742105/)
-
-[![GitHub followers](https://img.shields.io/github/followers/ml7715.svg?style=social&label=Follow)](https://github.com/ml7715)
-
-<img style="float:right;" src="images/portfolio.png" /> [Personal Portfolio](www.facebook.com)
-
 
 ***
 
-
-## Sze Tyng Lee
+## Sze Tyng Lee &nbsp; [![LinkedIn profile](images/linkedin.png)](https://www.linkedin.com/in/leeszetyng/) &nbsp; [![Github profile](images/github.png)](https://github.com/szetyng) &nbsp; [![Personal portfolio](images/portfolio.png)]()
 
 ![](https://avatars1.githubusercontent.com/u/19592005?s=200&v=4)
-[<img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>](https://www.linkedin.com/in/leeszetyng/)
-
-[![GitHub followers](https://img.shields.io/github/followers/szetyng.svg?style=social&label=Follow)](https://github.com/szetyng)
-
-<img style="float:right;" src="images/portfolio.png" /> [Personal Portfolio](www.facebook.com)
-
 
 ***
 
