@@ -44,7 +44,7 @@
    * [Demonstration Video](https://www.youtube.com/watch?v=amuV0z9eVg4) 
 * [**The Team**](https://github.com/lorenzo2897/vscode-ipe/wiki/The-Team)
 * [**Licences**](https://github.com/lorenzo2897/vscode-ipe/wiki/Licences)
-* [**Acknowledgements** - RAJ](https://github.com/lorenzo2897/vscode-ipe/wiki/Acknowledgements)
+* [**Acknowledgements**](https://github.com/lorenzo2897/vscode-ipe/wiki/Acknowledgements)
 * [**Help & Support**](https://github.com/lorenzo2897/vscode-ipe/wiki/Help-&-Support)
 * [**Feedback**](https://github.com/lorenzo2897/vscode-ipe/wiki/Feedback)
 * [**References** - TEAM](https://github.com/lorenzo2897/vscode-ipe/wiki/References)
