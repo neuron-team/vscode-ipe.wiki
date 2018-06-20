@@ -1,17 +1,46 @@
-## Do you have any specific recommendations in terms of features to help improve this extension?
+## What features of current IDEs/developer tools attracted you to use them?
 
-### "Sounds good as it is"
+**"Simple Interface"**
 
-### "Look at Jupyter NBExtensions, pretty much all of those modules have some use to a large number of end users, especially things like execution time, prettify and other quality of life plugins"
+**"Easy Learning curve"**
 
-### "Make the most of the things you have described as options. You'll never please everyone otherwise. Also I find myself regularly changing coding environment settings depending on what I am working on"
+**"A lot of functionality that simplifies computation"**
 
-### "It would be nice to have the option to package your Jupyter notebook and related data files and then have an easy way to open them on a different machine"
+**"Ease of use"**
 
-### "I tend to use free hosted notebooks quite a lot, so integration with them is always nice"
+**"Easy I/O so I don't have to do a lot of plumbing"**
 
-### "When it recommends libraries to install, it should give the library name to prevent malicious code execution" 
+**"Variables explorer"**
 
-### "With a highlight and run feature, the biggest problem would be maintaining context, i.e. not a lot of code can be run in isolation, it would be nice to still have access to previous variables without needing to rerun the required cells"
+**"User Interface and very high compatibility with many languages and software"**
 
-### "A big gripe with Jupyter is that the code completion is poor/slow. Integrating Vs code's intelligence would be nice"
+**"Simplicity and customisation"**
+
+**"Quick scripting and incremental development"**
+
+**"Popularity and good support"**
+
+**"The fast repl, the fact that they are free, the fact that you can edit your code and not have to run all of it again"**
+
+**"Simplicity, a shallow learning curve and being well documented online"**
+
+**"Optimised linear-algebra and GPU support"**
+
+
+## Do you have any specific recommendations in terms of features to help improve this extension?**
+
+**"Sounds good as it is"**
+
+**"Look at Jupyter NBExtensions, pretty much all of those modules have some use to a large number of end users, especially things like execution time, prettify and other quality of life plugins"**
+
+**"Make the most of the things you have described as options. You'll never please everyone otherwise. Also I find myself regularly changing coding environment settings depending on what I am working on"**
+
+**"It would be nice to have the option to package your Jupyter notebook and related data files and then have an easy way to open them on a different machine"**
+
+**"I tend to use free hosted notebooks quite a lot, so integration with them is always nice"**
+
+**"When it recommends libraries to install, it should give the library name to prevent malicious code execution"**
+
+**"With a highlight and run feature, the biggest problem would be maintaining context, i.e. not a lot of code can be run in isolation, it would be nice to still have access to previous variables without needing to rerun the required cells"**
+
+**"A big gripe with Jupyter is that the code completion is poor/slow. Integrating Vs code's intelligence would be nice"**
