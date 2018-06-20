@@ -4,7 +4,7 @@
 ![Open Source Love](https://badges.frapsoft.com/os/mit/mit.svg?v=102)
 ![Build Status](https://semaphoreapp.com/api/v1/projects/d4cca506-99be-44d2-b19e-176f36ec8cf1/128505/shields_badge.svg)
 
-This Project was carried out by Third Year Students at Imperial College London. Issued by Microsoft, the project was undertaken with the objective to create an 'Interactive Programming Experience' that combines 'The rich editor experience in Visual Studio Code with the interactive programming model of Jupyter Notebooks'.
+Issued by Microsoft, this project was undertaken with the objective to create an _interactive programming experience_ that combines the rich editor experience of Visual Studio Code with the interactive programming model of Jupyter Notebooks. The project was carried out by third year students at Imperial College London; meet the team [here](https://github.com/lorenzo2897/vscode-ipe/wiki/The-Team).
 
 Getting Started Quick Links:
 
