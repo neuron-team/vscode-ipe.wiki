@@ -1,4 +1,3 @@
-# Installation Instructions
 
 1. Download the latest release as a **.vsix** file from [our online repository](https://github.com/lorenzo2897/vscode-ipe/releases/latest)
 1. Open Visual Studio Code on your computer
