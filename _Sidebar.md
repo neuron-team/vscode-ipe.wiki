@@ -8,11 +8,11 @@
    * [Design Approach](https://github.com/lorenzo2897/vscode-ipe/wiki/Design-Approach)
    * [Project Timeline](https://github.com/lorenzo2897/vscode-ipe/wiki/Project-Timeline)
    * [Version History](https://github.com/lorenzo2897/vscode-ipe/releases)
-* **User Feedback - RAJ**
+* **User Feedback**
   * [Preliminary Survey Results](https://github.com/lorenzo2897/vscode-ipe/wiki/Preliminary-Survey-Results)
-  * [User Survey Results](https://github.com/lorenzo2897/vscode-ipe/wiki/User-Survey-Results) 
-  * [User Suggestions](https://github.com/lorenzo2897/vscode-ipe/wiki/User-Suggestions)
-  * [User Reviews](https://github.com/lorenzo2897/vscode-ipe/wiki/User-Reviews)
+  * [User Survey Results - RAJ](https://github.com/lorenzo2897/vscode-ipe/wiki/User-Survey-Results) 
+  * [User Suggestions - TEAM](https://github.com/lorenzo2897/vscode-ipe/wiki/User-Suggestions)
+  * [User Reviews - TEAM](https://github.com/lorenzo2897/vscode-ipe/wiki/User-Reviews)
 * **Social Responsibility - RAJ**
    * [Report of Ethical Consequences](https://github.com/lorenzo2897/vscode-ipe/wiki/Report-of-Ethical-Consequences) 
    * [Sustainability Report](https://github.com/lorenzo2897/vscode-ipe/wiki/Sustainability-Report)
