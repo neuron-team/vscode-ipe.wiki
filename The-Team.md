@@ -7,10 +7,11 @@ _Project demonstration, Imperial College London, June 14th 2018_
 ### Louis Kueh
 
 ![](https://avatars1.githubusercontent.com/u/2521843?s=200&v=4)
-[<img style="float:right;" src=https://www.dsgfs.com/wp-content/uploads/2014/11/LinkedIn-View-Button.png>](https://www.linkedin.com/in/louiskueh/)
-[![GitHub followers](https://img.shields.io/github/followers/jovanhan2.svg?style=social&label=Follow)](https://github.com/jovanhan2)
-
-<img style="float:right;" src="images/portfolio.png" /> [Personal Portfolio](https://louiskueh.com/oldWebsite/)
+<div>
+    <img style="float:right;" src="images/linkedin.png" /> [LinkedIn profile](https://www.linkedin.com/in/louiskueh/)
+    <img style="float:right;" src="images/github.png" /> [Github profile](https://louiskueh.com/oldWebsite/)
+    <img style="float:right;" src="images/portfolio.png" /> [Personal Portfolio](https://louiskueh.com/oldWebsite/)
+</div>
 
 
 ***
