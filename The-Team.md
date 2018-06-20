@@ -29,7 +29,7 @@ _Project demonstration, Imperial College London, June 14th 2018_
 
 ***
 
-## Luke Quinlan &nbsp; [![LinkedIn profile](images/linkedin.png)](https://www.linkedin.com/in/luke-quinlan/) &nbsp; [![Github profile](images/github.png)](https://github.com/LukeyQ1) &nbsp; [![Personal portfolio](images/portfolio.png)]()
+## Luke Quinlan &nbsp; [![LinkedIn profile](images/linkedin.png)](https://www.linkedin.com/in/luke-quinlan/) &nbsp; [![Github profile](images/github.png)](https://github.com/LukeyQ1) &nbsp; [![Personal portfolio](https://lukequinlan.com/)]()
 
 ![](images/luke.jpeg)
 
