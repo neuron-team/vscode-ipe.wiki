@@ -71,7 +71,7 @@ _Project demonstration, Imperial College London, June 14th 2018_
 
 [![GitHub followers](https://img.shields.io/github/followers/lorenzo2897.svg?style=social&label=Follow)](https://github.com/lorenzo2897)
 
-<img style="float:right;" src=https://cdn3.iconfinder.com/data/icons/security-and-protection/512/idetification_security_identity_card_flat_icon-24.png>        [Personal Portfolio](www.facebook.com)
+<img style="float:right;" src=https://cdn3.iconfinder.com/data/icons/security-and-protection/512/idetification_security_identity_card_flat_icon-24.png>        [Personal website](https://silvestri.io/)
 
 
 ***
