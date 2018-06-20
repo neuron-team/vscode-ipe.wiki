@@ -7,42 +7,42 @@ _Project demonstration, Imperial College London, June 14th 2018_
 
 ## Louis Kueh &nbsp; [![LinkedIn profile](images/linkedin.png)](https://www.linkedin.com/in/louiskueh/) &nbsp; [![Github profile](images/github.png)](https://louiskueh.com/oldWebsite/) &nbsp; [![Personal portfolio](images/portfolio.png)](https://louiskueh.com/oldWebsite/)
 
-![](https://avatars1.githubusercontent.com/u/2521843?s=200&v=4)
+![](images/louis.jpeg)
 
 ***
 
 ## Marco Lavalle &nbsp; [![LinkedIn profile](images/linkedin.png)](https://www.linkedin.com/in/marco-lavalle-133742105/) &nbsp; [![Github profile](images/github.png)](https://github.com/ml7715) &nbsp; [![Personal portfolio](images/portfolio.png)]()
 
-![](https://avatars0.githubusercontent.com/u/17273368?s=200&v=4)
+![](images/marco.jpeg)
 
 ***
 
 ## Sze Tyng Lee &nbsp; [![LinkedIn profile](images/linkedin.png)](https://www.linkedin.com/in/leeszetyng/) &nbsp; [![Github profile](images/github.png)](https://github.com/szetyng) &nbsp; [![Personal portfolio](images/portfolio.png)]()
 
-![](https://avatars1.githubusercontent.com/u/19592005?s=200&v=4)
+![](images/szetyng.jpeg)
 
 ***
 
 ## Rajan Patel &nbsp; [![LinkedIn profile](images/linkedin.png)](https://www.linkedin.com/in/rajan-patel-361968123/) &nbsp; [![Github profile](images/github.png)](https://github.com/RajanPatel97) &nbsp; [![Personal portfolio](images/portfolio.png)]()
 
-![](https://media.licdn.com/dms/image/C5103AQFX2VCp60P9mg/profile-displayphoto-shrink_200_200/0?e=1532563200&v=beta&t=sqNCzVAvdE1vyG0jV5trQ-1kiyLon7gETsC65KzIazk)
+![](images/rajan.jpeg)
 
 ***
 
 ## Luke Quinlan &nbsp; [![LinkedIn profile](images/linkedin.png)](https://www.linkedin.com/in/luke-quinlan/) &nbsp; [![Github profile](images/github.png)](https://github.com/LukeyQ1) &nbsp; [![Personal portfolio](images/portfolio.png)]()
 
-![](https://media.licdn.com/dms/image/C4D03AQHCipzvhWSjvQ/profile-displayphoto-shrink_800_800/0?e=1532563200&v=beta&t=TDtTicRX4FRgCHp5XWgTB3zGEvkbWTIXy9Ivul9SOoY)
+![](images/luke.jpeg)
 
 ***
 
 ## Lorenzo Silvestri &nbsp; [![LinkedIn profile](images/linkedin.png)](https://uk.linkedin.com/in/lorenzo-silvestri-54bb4a138) &nbsp; [![Github profile](images/github.png)](https://github.com/lorenzo2897) &nbsp; [![Personal portfolio](images/portfolio.png)](https://silvestri.io/)
 
-![](https://avatars2.githubusercontent.com/u/18176711?s=200&v=4)
+![](images/lorenzo.jpeg)
 
 ***
 
 ## Kavin Winson &nbsp; [![LinkedIn profile](images/linkedin.png)](https://www.linkedin.com/in/kavin-winson-13b15113b/) &nbsp; [![Github profile](images/github.png)](https://github.com/kavinwinson) &nbsp; [![Personal portfolio](images/portfolio.png)]()
 
-![](https://avatars0.githubusercontent.com/u/23655667?s=200&v=4)
+![](images/kavin.jpeg)
 
 ***
