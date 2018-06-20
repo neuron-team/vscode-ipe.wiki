@@ -4,14 +4,9 @@ _Project demonstration, Imperial College London, June 14th 2018_
 ***
 ## Team Members
 
-### Louis Kueh
+### Louis Kueh &nbsp; [![LinkedIn profile](images/linkedin.png)](https://www.linkedin.com/in/louiskueh/) [![Github profile](images/github.png)](https://louiskueh.com/oldWebsite/) [![Personal portfolio](images/portfolio.png)](https://louiskueh.com/oldWebsite/)
 
 ![](https://avatars1.githubusercontent.com/u/2521843?s=200&v=4)
-[![LinkedIn profile](images/linkedin.png)](https://www.linkedin.com/in/louiskueh/)
-[![Github profile](images/github.png)](https://louiskueh.com/oldWebsite/)
-[![Personal portfolio](images/portfolio.png)](https://louiskueh.com/oldWebsite/)
-
-
 
 ***
 
