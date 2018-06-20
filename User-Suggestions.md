@@ -1,3 +1,5 @@
+In order to tailor neuron to our users, we constantly asked for suggestions on current and proposed features. User suggestions followed by the corresponding action taken by the team have been highlighted below: 
+
 ## What features of current IDEs/developer tools attracted you to use them?
 
 **"Simple Interface"**
