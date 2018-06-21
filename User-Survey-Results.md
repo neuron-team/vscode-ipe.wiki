@@ -2,16 +2,16 @@
 
 ![](https://github.com/RajanPatel97/neuron/blob/master/Images/Survey%20Charts/p1.png)
 ![](https://github.com/RajanPatel97/neuron/blob/master/Images/Survey%20Charts/highlight.png)
+![](https://github.com/RajanPatel97/neuron/blob/master/Images/Survey%20Charts/execute%20code%20output.png)
 ![](https://github.com/RajanPatel97/neuron/blob/master/Images/Survey%20Charts/p2.png)
-
 ![](https://github.com/RajanPatel97/neuron/blob/master/Images/Survey%20Charts/Data%20Science%20Languages.png)
-
 ![](https://github.com/RajanPatel97/neuron/blob/master/Images/Survey%20Charts/p3.png)
-
 ![](https://github.com/RajanPatel97/neuron/blob/master/Images/Survey%20Charts/libarary%20install%20permissions.png)
 ![](https://github.com/RajanPatel97/neuron/blob/master/Images/Survey%20Charts/p4.png)
 ![](https://github.com/RajanPatel97/neuron/blob/master/Images/Survey%20Charts/p5.png)
 ![](https://github.com/RajanPatel97/neuron/blob/master/Images/Survey%20Charts/output%20cards.png)
 ![](https://github.com/RajanPatel97/neuron/blob/master/Images/Survey%20Charts/p6.png)
+![](https://github.com/RajanPatel97/neuron/blob/master/Images/Survey%20Charts/output%20search.png)
 ![](https://github.com/RajanPatel97/neuron/blob/master/Images/Survey%20Charts/p7.png)
 ![](https://github.com/RajanPatel97/neuron/blob/master/Images/Survey%20Charts/p8.png)
+![](https://github.com/RajanPatel97/neuron/blob/master/Images/Survey%20Charts/implemented%20notebook.png)
