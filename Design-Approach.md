@@ -29,13 +29,12 @@ The framework was chosen by the team as it allowed multiple people to contribute
 Github was the tool of choice for source control. Git easily allowed the team to contribute to the project in a efficient manner, by keeping track of the required changes and the issues present in the codebase.
 
 ## User Interaction Model
-**How to execute the code? Why do these things?** Talk about how the extension is activated? How the kernels are called, how Jupyter is called. When is the kernel started?
 
-The user interaction model adopted aimed to limit complexity. This was achieved by hiding most of the environment setup and complications from the user.
+The user interaction model adopted aimed to limit complexity. This was achieved by hiding most of the environment setup and complications from the user, allowing a seamless experience. The user can concentrate on the coding and does not have to worry about code execution and missing dependencies. The extensions tries to ease the development by providing auto installation of missing libraries as well as auto import of modules to facilitate iterative executions.
 
 ## Expandability of the Extension
 
-
+The extension was developed in a language agnostic way in order to allow future expandability. The entirety of the backend and frontend codebase can be reused to add support to new kernels. Some language specific routines in the backend are necessary to support kernel switching and Jupyter export, however no more than a few dozens of code are necessary to support new kernels.
 
 ## Frontend Styling
 
