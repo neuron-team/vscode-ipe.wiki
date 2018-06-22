@@ -50,4 +50,7 @@ In order to tailor the neuron user experience, we constantly asked for suggestio
 - Hid some of the options under drop-down menus to simplify the user interaction.
 - Added full setup for the Jupyter Notebook session used to allow usage of existing and remote instances.
 - Automated kernel switching on file change.
+- Added the option to restart existing kernels.
+- Decided to use same kernel for every file written in a specific language to maintain contex for the user.
 - Added import/export of Jupyter Notebook files (.ipynb).
+- Changed module install user interaction model.
