@@ -1,4 +1,3 @@
-# Summary of Client Meeting 4
 ## June 13 2018 17:00-17:30
 
 ### Progress since Last Meeting
