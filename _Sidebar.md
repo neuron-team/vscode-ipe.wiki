@@ -28,7 +28,7 @@
      * Week 5 - RAJ
      * Week 6 - RAJ
      * Week 7 - RAJ
-     * Week 8 - TEAM
+     * [Week 8](https://github.com/lorenzo2897/vscode-ipe/wiki/Week-8-Team-Meeting-Minutes)
    * _Summaries from Client Meetings_
      * [Client Meeting 1](https://github.com/lorenzo2897/vscode-ipe/wiki/Client-Meeting-1) 
      * [Client Meeting 2](https://github.com/lorenzo2897/vscode-ipe/wiki/Client-Meeting-2)
