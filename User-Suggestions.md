@@ -29,9 +29,7 @@ In order to tailor the neuron user experience, we constantly asked for suggestio
 **"Optimised linear-algebra and GPU support"**
 
 
-## Do you have any specific recommendations in terms of features to help improve this extension?**
-
-**"Sounds good as it is"**
+## Do you have any specific recommendations in terms of features to help improve this extension?
 
 **"Look at Jupyter NBExtensions, pretty much all of those modules have some use to a large number of end users, especially things like execution time, prettify and other quality of life plugins"**
 
