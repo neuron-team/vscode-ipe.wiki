@@ -1,5 +1,3 @@
-# Summary of Client Meeting 2
-
 ## 30 May 2018 17:00-18:00
 
 ### Progress since last meeting
