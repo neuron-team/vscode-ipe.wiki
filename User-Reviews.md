@@ -1,3 +1,6 @@
+The feedback received from industry experts and academics was extremely positive, and highlighted some of the most valuable features of the extension.
+Some of the reviews received are listed below.
+
 ### "Intuitive and easy to get to grips with, would love to use the final product"
 ###### DSP Engineer, Cambridge Consultants
 
