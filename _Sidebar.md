@@ -9,7 +9,7 @@
    * [Project Timeline](https://github.com/lorenzo2897/vscode-ipe/wiki/Project-Timeline)
    * [Version History](https://github.com/lorenzo2897/vscode-ipe/releases)
    * [Testing](https://github.com/lorenzo2897/vscode-ipe/wiki/Testing)
-* **User Feedback - TEAM**
+* **User Feedback**
   * [Preliminary Survey Results](https://github.com/lorenzo2897/vscode-ipe/wiki/Preliminary-Survey-Results)
   * [User Survey Results](https://github.com/lorenzo2897/vscode-ipe/wiki/User-Survey-Results) 
   * [User Suggestions](https://github.com/lorenzo2897/vscode-ipe/wiki/User-Suggestions)
