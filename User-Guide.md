@@ -38,6 +38,9 @@ In it, the user is taken step by step on how to use the following features:
   * Re-Order Imported Jupyter Cells
   * Export Modified Cells back to Jupyter
 ***
+
+More information about the interface can be found in [Design Specification](https://github.com/lorenzo2897/vscode-ipe/wiki/Design-Specification).
+
 The best way to learn about neuron is by trying it first-hand. Click on the link below to download our demonstration script written in Python, which you can open in **neuron**. It offers a quick guide on how to make use of the features shown in the video above, from the very basic features to the more complex ones:
 
 [Python demonstration script](https://github.com/lorenzo2897/vscode-ipe/blob/master/test/demo.py)
