@@ -1,4 +1,3 @@
-# Summary of Client Meeting 5
 ## June 20 2018 17:00-18:00
 
 ### Final Stage Discussion
@@ -17,7 +16,8 @@
 <br>
 
 ### Feedback from Microsoft
-* Hack Booth: ...
+* Discussed Hackbooth Presentation and overall Performance at the booth
+* Positive feedback and comments from Lee Stott
 
 <br>
 
