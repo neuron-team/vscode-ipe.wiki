@@ -17,5 +17,7 @@
 
 * Commenting completed by Friday 22nd June
 * Wiki completed by Monday 25th June
+* Proof reading and tweaks until Submission on Wednesday 27th June
+
 
 
