@@ -1,7 +1,9 @@
 # 'Proof of Concept' Prototype - User Experience Survey
 
 ## Goal
-Validate a UX concept for a data scientist workflow in VS Code. This concept blends the rich editor experience in VS Code with the interactive programming model of Jupyter Notebooks. As the UX experience is neither a pure editor experience nor a pure Jupyter experience, the goal is to get feedback from customers on whether this is an experience that solves real problems that they have in their jobs.
+The UX concept elaborated for a data scientist workflow in VS Code were validated though user reviews. This was done to usefully enhance the integration between the rich editor experience in VS Code and the interactive programming model of Jupyter Notebooks, as the UX experience is neither a pure editor experience nor a pure Jupyter experience.
+Feedback was collected from costumers to conclude whether this is an experience that solves real problems that they have in their jobs.
+The responses obtained can be seen below:
 
 ***
 
