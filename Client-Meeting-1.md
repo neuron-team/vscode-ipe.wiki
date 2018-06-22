@@ -1,4 +1,3 @@
-# Summary From Client Meeting
 ## 3 May 2018, 17:00-18:00
 ### Goal
 * Make Visual Studio Code the EDITOR of choice for data scientists
