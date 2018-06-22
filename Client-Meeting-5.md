@@ -11,25 +11,21 @@
 #### Current Timeframe
 * Work on documentation: commenting codes and adding descriptions; to be completed by 1 week from today
 * Prepare for final submission
-* Summit peer assessment
+* Submit peer assessment
 
-<br>
 
 ### Feedback from Microsoft
+#### Hackbooth
 * Discussed Hackbooth Presentation and overall Performance at the booth
 * Positive feedback and comments from Lee Stott
 
-<br>
-
-### The Extension Future
+#### The Extension Future
 * Microsoft will publish the extension under Microsoft license
 * Process is still in the early stage
 * There will be an internal discussion to build a plan or conduct a survey
 * The extension will be promoted once released
 * They will create awareness for us of what has been achieved
 * The Microsoft team will be in touch about the extension
-
-<br>
 
 ### General Comments
 * Microsoft discusses internship and referee possibilities
