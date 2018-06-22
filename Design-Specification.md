@@ -1,6 +1,6 @@
 The VS Code IPE extension allows users to combine the experience of using a data science notebook interface with the functionalities of a robust code editor; users can execute code block by block and have both the input code and its output displayed in an output pane. This extension is aimed especially to provide a REPL environment for data scientists in VS Code. Currently, the languages being supported are Python and R. 
 
-![neuron](https://github.com/RajanPatel97/neuron/blob/master/Images/Screeshots/extension.png)
+![neuron](images/screenshots/extension.png)
 
 ## Contributions
 | Command   | Shortcut     | Action    |
@@ -18,7 +18,7 @@ Whenever a Python or R file is opened, there is button in the editor title bar t
 
 ### The Toolbar
 
-![Toolbar](https://github.com/RajanPatel97/neuron/blob/master/Images/Screeshots/toolbar.png)
+![Toolbar](images/screenshots/toolbar.png)
 
 #### Search
 Allows the user to search card titles and code to find the relevant cards.
@@ -41,7 +41,7 @@ Allows the user to manage multiple cards at a time, including deleting and expor
 With the press of a button, all the selected cards are exported to the Jupyter Notebook format.
 
 ### The Cards
-![Card](https://github.com/RajanPatel97/neuron/blob/master/Images/Screeshots/card.png)
+![Card](images/screenshots/card.png)
 
 #### Re-arrange
 Move cards using the arrows to easily organise your work.
