@@ -1,2 +1,1 @@
-A list of the outstanding issues is present in the GitHub repo.
-- [https://github.com/lorenzo2897/vscode-ipe/issues](Issues)
+A list of the outstanding issues is present in the GitHub repo and can be accessed [here](https://github.com/lorenzo2897/vscode-ipe/issues).
