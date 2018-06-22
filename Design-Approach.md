@@ -43,9 +43,18 @@ Actual front end design?
 
 ### Design Changes
 
+The look of the cards has changed considerable over time. Changes were tested internally within the team and then after internal feedback had been taken into account we looked for community feedback.
+
+#### Original
 ![Original Card](images/screenshots/cardv1.png)
+First Version of the card was very basic.
 
+#### Different Design Style
 ![New Design Style](images/screenshots/cardv2.png)
+Tested a different design to look more "native" to VS Code. The design moved away from the card approach however users found it hard to distinguish between blocks.
 
+#### Final
 ![Final Card Design](images/screenshots/cardFinal.png)
+The final design moved back to a more obvious card design similar to the original. Fonts, Icons and Colours were all refined from previous versions to match Microsoft and VS Code.
+
 
