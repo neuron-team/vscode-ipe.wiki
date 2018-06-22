@@ -3,21 +3,40 @@ neuron is an extension built in Typescript, an easy-to-use super set of JavaScr
 
 The Waterfall model was chosen over the Agile model for software development. Once the design of the first version of the software met base requirements, the implementation of further features was modular in nature and based on user feedback. Verification was carried out by comprehensive unit testing of features, which enabled maintenance and bug-fixing to be carried out efficiently.
 
-GitHub repository to manage source code, raise issues and create branches to introduce new features 
+A GitHub repository was set up to manage source code, raise issues and create branches to introduce new features.
+Once a basic implementation of the project was completed, issues were generated to summarise the new features to implement and the problems to solve. The issues were assigned to the persons to split the amount of work equally.
 
-Weekly team and client meetings, Dedicated Slack channels with Microsoft, Fortnightly progress reports for supervisors
+[Link to issues with assignments and description](https://github.com/lorenzo2897/vscode-ipe/issues?utf8=%E2%9C%93&q=)
+
+Furthermore, Weekly team and client meetings were held with Microsoft. A constant communication channel with the team was provided through dedicated Slack channels and emails. Fortnightly progress reports were sent to the Imperial supervisor as well as the Microsoft team.
 
 
 
 
+## Technologies Adopted
 
+### Typescript
 
-Why Typescript? Why Angular? Why GitHub? How did we divide the work?
+Typescript is a language created by Microsoft which adds type-safety support to javascript. It is the main language of choice when creating extensions for VSCode as it allows compilation of the written code and reduces the possibility of runtime errors.
 
+### Angular
+
+Angular is a front-end web application platform; it allows a modularisation of the front-end components as well as a scalable platform to develop resilient user interaction models.
+The framework was chosen by the team as it allowed multiple people to contribute to the front-end concurrently by subdividing the work into multiple components.
+
+### Github
+
+Github was the tool of choice for source control. Git easily allowed the team to contribute to the project in a efficient manner, by keeping track of the required changes and the issues present in the codebase.
+
+## User Interaction Model
 **How to execute the code? Why do these things?** Talk about how the extension is activated? How the kernels are called, how Jupyter is called. When is the kernel started?
 
-How to include more languages? As long as there Jupyter kernel for the language already exists.
+The user interaction model adopted aimed to limit complexity. This was achieved by hiding most of the environment setup and complications from the user.
 
-Talk about how the cards are created: card title algorithm. 
+## Expandability of the Extension
+
+
+
+## Frontend Styling
 
 Actual front end design?
