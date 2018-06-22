@@ -38,7 +38,13 @@ The extension was developed in a language agnostic way in order to allow future 
 
 ## Frontend Styling
 
-Actual front end design?
+### HTML and CSS
+
+Although the Angular framework is used to perform the frontend functions the styling is done entirely in HTML and CSS. The first stage of styling to get the basic styling classes and property for the elements down. This meant that to adjust the style of any element these property values would just need to be adjusted and tweaks, no new markup would be needed. This allowed the styling to be changed quickly so that many different stylings could be evaluated in a short space of time.
+
+### Compatibility
+
+The styling adapts to the user's VS Code colour theme to allow optimal readability and good contrast. This ensures the extension is uniform with the rest of VS code. The icons and button styles and colours were chosen to integrate with the design model of VS Code. The Output Pane is designed to dynamically adjust to  different screen sizes. Furthermore the user accessibility is aided though the presence of tooltips on hovers. 
 
 
 ### Design Changes
