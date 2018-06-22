@@ -46,3 +46,8 @@ In order to tailor the neuron user experience, we constantly asked for suggestio
 **"A big gripe with Jupyter is that the code completion is poor/slow. Integrating Vs code's intelligence would be nice"**
 
 ## Action taken by the team as a result of the suggestions above:
+
+- Hid some of the options under drop-down menus to simplify the user interaction.
+- Added full setup for the Jupyter Notebook session used to allow usage of existing and remote instances.
+- Automated kernel switching on file change.
+- Added import/export of Jupyter Notebook files (.ipynb).
