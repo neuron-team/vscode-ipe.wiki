@@ -39,3 +39,13 @@ The extension was developed in a language agnostic way in order to allow future 
 ## Frontend Styling
 
 Actual front end design?
+
+
+### Design Changes
+
+![Original Card](images/screenshots/cardv1.png)
+
+![New Design Style](images/screenshots/cardv2.png)
+
+![Final Card Design](images/screenshots/cardFinal.png)
+
