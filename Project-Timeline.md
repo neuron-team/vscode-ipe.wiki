@@ -2,7 +2,7 @@
 
 Major Changes to the Codebase
 
-The major changes to the extension are listed below linked to the relevant pull request which provides additional information.
+The major changes to the extension are listed below linked to the relevant pull request, which provides additional information.
 
 - [Backend elaboration #31](https://github.com/lorenzo2897/vscode-ipe/pull/31)
 - [Frontend #42](https://github.com/lorenzo2897/vscode-ipe/pull/42)
