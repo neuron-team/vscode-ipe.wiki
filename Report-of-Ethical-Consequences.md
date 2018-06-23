@@ -6,11 +6,11 @@ The term "open source" refers to something people can modify and share because i
 There are advantages and disadvantages in developing open source software and its adoption really depends on who is creating the software, why they are creating it and for what purpose.
 
 ## Advantages
-1. In current ecosystem of new software releases there is virtually a free open-source version of software for every paid proprietary software system. This means that non-institutional everyday users have a choice of not paying for over-priced software. 
+1. In the current ecosystem of new software releases there is virtually a free open-source version of software for every paid proprietary software system. This means that non-institutional everyday users have a choice of not paying for over-priced software. 
 
 2. Programs can continually evolve in real time as developers add to and modify them, meaning it can be better quality, more secure and less susceptible to bugs than proprietary systems, because there are many active users constantly weeding out problems.
 
-3. Using open source software also means you are not locked into using a particular vendor’s propriety software which often restrict cross-compatibly with other software and devices. 
+3. Using open source software also means you are not locked into using a particular vendor’s propriety software which often restrict cross-compatibly with other programs and devices. 
 
 4. You can modify and adapt open source software for your own requirements as long as their is community consensus, something that is not possible with proprietary systems.
 
@@ -27,17 +27,13 @@ There are advantages and disadvantages in developing open source software and it
 
 5. Although having an open system means that there are many people identifying bugs and fixing them, it also means that malicious users can potentially view it and exploit any vulnerabilities. This may be very harmful to users in the long-term.
 
+Neuron is an open source application operating under the [MIT License](https://github.com/lorenzo2897/vscode-ipe/wiki/Licences) , since Microsoft and especially the team strongly endorse and believe that the open-source philosophy empowers developers and users.
 
 ## Collecting & Sharing User Data
-If you collect data, it's a safe bet that your organization will someday be caught between serving your customers and serving the government. Requests to deliver data to legal entities are becoming increasingly common, leaving more and more software and services organizations to contemplate to what extent they will betray their customers' privacy before the law. You can scrutinize these requests and even hire your own lawyers to contest whether they are truly lawful, but the reality is that the courts will be debating legalities long after your funding runs out.
+When applications collect, store and share user data with third parties, both the developer and the third party must have the permission of user to do so and their intentions must be made abundantly clear. EU laws such as GDPR aide in regulating and protecting the distribution of user data. In recent months, many companies that provide
 
-There are no easy solutions. Some companies are choosing to leave the business rather than lie to their customers. Others are trying to be more open about requests, which the government often tries to forbid.
-## Advertising Products to Users
-It's a well-worn adage of the startup era: If you're not paying for a service, you're not a customer; you're the product.
 
-On the Internet, "free" services abound. In fact, the question of where the money will come from is often put off, being off putting. We just build the amazingness, keep an eye on the adoption metrics, and figure someone else will take care of the dirty work of keeping the server lights on. Worst case, there are always ads.
 
-Developers need to be upfront about who will support their work and where the money will come from. Any changes should be communicated to users in a clear, timely fashion to avoid shock and blowback. Transforming people into products is an ethical shift not to be taken lightly. Shady ad deals, shady ad networks -- we need to be careful how we handle the implicit trust of early adopters.
 ## Software Security & User Protection
 
 Some say that everything should be double-encrypted with two different algorithms and locked in a hard disk that is kept in a safe. Alas, the overhead slows the system to a crawl and makes development 10 times more onerous. To make matters worse, if one bit gets flipped or one part of the algorithm is wrong, the data is all lost because the encryption can't be undone.
