@@ -5,7 +5,7 @@ The term "open source" refers to something people can modify and share because i
 
 There are advantages and disadvantages in developing open source software and its adoption really depends on who is creating the software, why they are creating it and for what purpose.
 
-## Advantages
+### Advantages
 1. In the current ecosystem of new software releases there is virtually a free open-source version of software for every paid proprietary software system. This means that non-institutional everyday users have a choice of not paying for over-priced software. 
 
 2. Programs can continually evolve in real time as developers add to and modify them, meaning it can be better quality, more secure and less susceptible to bugs than proprietary systems, because there are many active users constantly weeding out problems.
@@ -16,7 +16,7 @@ There are advantages and disadvantages in developing open source software and it
 
 5. When you want to change a particular feature and there is no community consensus, then you can fork the software and adapt it to your liking. 
 
-## Disadvantages
+### Disadvantages
 1. Because there is no need to create a commercial product that will generate revenue, open source software can tend to evolve more in line with developers’ wishes than meeting the needs of the end user.
 
 2. For the same reason, they can be less “user-friendly” and not as easy to use because less attention is paid to developing the user interface, as most early users are probably competent programmers. 
@@ -36,4 +36,6 @@ The team had decided in advance that Neuron would be developed as an open-source
 ## Software Security & User Protection
 Throughout the duration of the project, thorough testing on both the front-end and the back-end of Neuron has taken place. Whenever a bug has been identified, a subsequent issue has been raised and a developer would be allocated to resolve the issue. Once the issue is resolved, 2 different developers would review the code to ensure there is full integration, no new bugs and no malicious code. Unit tests for each and every feature have been developed to ensure that the software is stable before the final release. Great care has been taken to ensure there are no lines of malicious code that sits inside Neuron. 
 
-Any installation tasks such as installing Jupyter, new libraries or dependencies require direct permission from the user, else they will not be installed. Furthermore, if a new developer wishes to contribute to the project they will require permission and their track record will be screened from the original authors before they are added as a contributor. Code reviews will still take place for new contributors as well. 
+Any installation tasks such as installing Jupyter, new libraries or dependencies require direct permission from the user, else they will not be installed. Furthermore, if a new developer wishes to contribute to the project they will require permission and their track record will be screened from the original authors before they are added as a contributor. Code reviews will still take place for new contributors as well.
+
+The team takes software security very seriously and thus the above strategies have been implemented to ensure that the protection of the user and their data are as safe as possible and that it is one of our upmost concerns. 
