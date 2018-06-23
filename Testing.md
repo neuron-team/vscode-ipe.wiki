@@ -1,6 +1,9 @@
 # Manual testing
 Proper operation can be seen through key stages in a demonstration video linked below. These stages have been tested manually. Currently, there are 26 stages to confirm proper operation. These have been split into 5 main categories:
 
+[![Demonstration Video](https://j.gifs.com/9QzNzx.gif)](https://www.youtube.com/watch?v=amuV0z9eVg4)
+
+
 ## Interface
 * Interactive Execution
 * Reorder Cards
@@ -33,6 +36,4 @@ Proper operation can be seen through key stages in a demonstration video linked 
 * Re-Order Imported Jupyter Cells
 * Export Modified Cells back to Jupyter
 
-
-[![Demonstration Video](https://j.gifs.com/9QzNzx.gif)](https://www.youtube.com/watch?v=amuV0z9eVg4)
 
