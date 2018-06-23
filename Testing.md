@@ -44,8 +44,11 @@ These tests are used to ensure functionality of each individual (unit) module. F
 
 Furthermore, these tests were used in a continuous integration process. These enabled each individual to fully test their code before integrating it with the main branch, ensuring there were no bugs. An example would be running these tests after developing the desired feature, and checking if the tests still pass. This established a baseline of functionality for the application, as each test would have to be passed before it could be merged with the main branch.
 
-
 ## Front-end
+
+As with the design specification, the neuron extension is built in Typescript, with Angular CLI working alongside as the front-end framework. The modular structure of the front-end components allows well-organised unit-testing for features performance and maintenance before actual publication.
+
+The Angular CLI has Jasmine Test Framework integrated for testing purposes, with the karma test runner iterating over our test scripts, each targeting one modular component. The total 46 front-end unit tests are organised under main functionality as follows:
 
 ### AnsiColorizePipe
 * Does not modify string
@@ -102,4 +105,40 @@ Furthermore, these tests were used in a continuous integration process. These en
 * Checkboxes should be be linked to filterstate variable
 * Eventemitter should emit inputted search query once query has been inputted
 
+## Backend
 
+Backend tests were achieved through running a special instance of VS Code, the `Extension Development Host`. The back end unit tests can also be referred to as integration test. This was because access to the full VS Code api was required, as the functionality go beyond unit tests that can run in isolation from a VS Code window.
+
+These unit tests utilize the mocha framework in conjunction with the VS Code API.
+
+These tests follows the official testing guide from Microsoft VS code, which can be found here [VS Code Testing](https://code.visualstudio.com/docs/extensions/testing-extensions).
+
+### CardManager Tests
+* Adding card to cards array works - addCard()
+* Move cards up works - moveCardUp() 
+* Move cards up works even with 1 card -moveCardUp()
+* Move cards down works - moveCardDown()
+* Move cards down works with one card - moveCardDown()
+* Delete card works - deleteCard()
+* Change title test - changeTitle()
+* collapseCode()
+* collapseOutput()
+* collapseCard()
+* getCardId()
+* addCustomCard()
+* editCustomCard()
+### ContentHelper Tests
+* Make title from source code
+* Make title from source code with function
+* Make title from source code with multiple brackets
+* Install module calls terminal correctly
+* Increment ID works
+* Checking interpret rich function
+* Checking interpret rich function text/plain
+* Checking interpret rich function vnd.jupyter
+* Checking interpret rich function vnd.jupyter
+* Checking interpret rich function image/jepg
+* Checking interpret rich function application/vnd.plotly.v1+json
+
+## Further improvement
+For software testing, there can and always will be more to do. As a group a consensus was reached to develop a balance between implementing new features to meet the client’s needs and enforcing existing code through tests. In the future it is more than likely more tests will be added to extend the code coverage.
