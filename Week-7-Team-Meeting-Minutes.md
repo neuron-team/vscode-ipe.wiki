@@ -5,4 +5,4 @@
 ### Next Steps
 
 
-### Next Meeting: Wednesday 20 June
+### Next Meeting: Wednesday 20th June
