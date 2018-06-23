@@ -33,17 +33,5 @@ Neuron is an open source application operating under the [MIT License](https://g
 When applications collect, store and share user data with third parties, both the developer and the third party must have the permission of the user to do so and their intentions must be made abundantly clear. EU laws such as GDPR aide in regulating and protecting the distribution of user data. In recent months, many companies that provide free software in exchange for tailored advertising have come under scrutiny for mis-handling user data, which has had serious legal ramifications for the future regulation of their respective industries. 
 
 The team had decided in advance that Neuron would be developed as an open-source application and would not collect or store specific user data. Microsoft's track record and business strategy under Satya Nadella of keeping acquired platforms such as LinkedIn and GitHub free to use, gives the team great confidence that Neuron will stay open and free in the future. 
-
 ## Software Security & User Protection
-
-Some say that everything should be double-encrypted with two different algorithms and locked in a hard disk that is kept in a safe. Alas, the overhead slows the system to a crawl and makes development 10 times more onerous. To make matters worse, if one bit gets flipped or one part of the algorithm is wrong, the data is all lost because the encryption can't be undone.
-
-Others don't want to lift a finger to protect the data. The next team can add special encryption later if it's necessary, the developers might say. Or they might argue that there's nothing sensitive about it. Teams that ignore these responsibilities are usually able to generate plenty of other code and create piles of wonderful features that people crave. Who cares if they're secure?
-
-There's no simple answer to how much protection to apply. There are only guesses. More is always better -- until the data is lost or the product doesn't ship.
 ## Bug-Fixing and Patches
-It's hard enough to negotiate the ethical shoals when they involve active decisions, but it's even harder when the problem can be pushed aside and labeled a bug that will be fixed eventually. How hard should we work to fix the problems that somehow slipped into running code? Do we drop everything? How do we decide whether a bug is serious enough to be fixed? 
-
-Isaac Asimov confronted this issue long ago when he wrote his laws of robotics and inserted one that forbid a robot from doing nothing if a human would be harmed through the robot's inaction. Of course his robots had positronic brains that could see all the facets of a problem instantly and solve them. The questions for developers are so complicated that many bugs go ignored and unfixed because no one wants to even think about them.
-
-Can a company prioritize the list fairly? Are some customers more important than others? Can a programmer play favorites by choosing one bug over another? This is even more difficult to contemplate when you realize that it's hard to anticipate how much harm will come from any given bug.
