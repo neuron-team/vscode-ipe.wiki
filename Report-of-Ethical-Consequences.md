@@ -34,10 +34,6 @@ When applications collect, store and share user data with third parties, both th
 
 The team had decided in advance that Neuron would be developed as an open-source application and would not collect or store specific user data. Microsoft's track record and business strategy under Satya Nadella of keeping acquired platforms such as LinkedIn and GitHub free to use, gives the team great confidence that Neuron will stay open and free in the future. 
 ## Software Security & User Protection
-Throughout the duration of the project, thorough testing of the software has taken place
-unit tests
-stable release
-code reviews
-malicous code
-installing jupyter and libraries and dependicies
-adding new contributers
+Throughout the duration of the project, thorough testing on both the front-end and the back-end of Neuron has taken place. Whenever a bug has been identified, a subsequent issue has been raised and a developer would be allocated to resolve the issue. Once the issue is resolved, 2 different developers would review the code to ensure there is full integration, no new bugs and no malicious code. Unit tests for each and every feature have been developed to ensure that the software is stable before the final release. Great care has been taken to ensure there are no lines of malicious code that sits inside Neuron. 
+
+Any installation tasks such as installing Jupyter, new libraries or dependencies require direct permission from the user, else they will not be installed. Furthermore, if a new developer wishes to contribute to the project they will require permission and their track record will be screened from the original authors before they are added as a contributor. Code reviews will still take place for new contributors as well. 
