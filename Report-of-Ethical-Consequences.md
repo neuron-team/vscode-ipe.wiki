@@ -34,4 +34,10 @@ When applications collect, store and share user data with third parties, both th
 
 The team had decided in advance that Neuron would be developed as an open-source application and would not collect or store specific user data. Microsoft's track record and business strategy under Satya Nadella of keeping acquired platforms such as LinkedIn and GitHub free to use, gives the team great confidence that Neuron will stay open and free in the future. 
 ## Software Security & User Protection
-## Bug-Fixing and Patches
+Throughout the duration of the project, thorough testing of the software has taken place
+unit tests
+stable release
+code reviews
+malicous code
+installing jupyter and libraries and dependicies
+adding new contributers
