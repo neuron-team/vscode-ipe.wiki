@@ -38,6 +38,13 @@ Proper operation can be seen through key stages in a demonstration video linked 
 
 # Unit tests 
 
+The front-end (user interface) and backend (background logic) side of the application have 46 and 24 unit tests written for each respectively, for a total of 70 tests.
+
+These tests are used to ensure functionality of each individual (unit) module. For example, ensuring that a particular component works on its own is of paramount importance when debugging an issue, especially when multiple components depend on one another. Having the knowledge that one component works fully can speed up the debugging process dramatically.
+
+Furthermore, these tests were used in a continuous integration process. These enabled each individual to fully test their code before integrating it with the main branch, ensuring there were no bugs. An example would be running these tests after developing the desired feature, and checking if the tests still pass. This established a baseline of functionality for the application, as each test would have to be passed before it could be merged with the main branch.
+
+
 ## Front-end
 
 ### AnsiColorizePipe
