@@ -30,9 +30,9 @@ There are advantages and disadvantages in developing open source software and it
 Neuron is an open source application operating under the [MIT License](https://github.com/lorenzo2897/vscode-ipe/wiki/Licences) , since Microsoft and especially the team strongly endorse and believe that the open-source philosophy empowers developers and users.
 
 ## Collecting & Sharing User Data
-When applications collect, store and share user data with third parties, both the developer and the third party must have the permission of user to do so and their intentions must be made abundantly clear. EU laws such as GDPR aide in regulating and protecting the distribution of user data. In recent months, many companies that provide
+When applications collect, store and share user data with third parties, both the developer and the third party must have the permission of the user to do so and their intentions must be made abundantly clear. EU laws such as GDPR aide in regulating and protecting the distribution of user data. In recent months, many companies that provide free software in exchange for tailored advertising have come under scrutiny for mis-handling user data, which has had serious legal ramifications for the future regulation of their respective industries. 
 
-
+The team had decided in advance that Neuron would be developed as an open-source application and would not collect or store specific user data. Microsoft's track record and business strategy under Satya Nadella of keeping acquired platforms such as LinkedIn and GitHub free to use, gives the team great confidence that Neuron will stay open and free in the future. 
 
 ## Software Security & User Protection
 
