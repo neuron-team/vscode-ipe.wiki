@@ -25,9 +25,9 @@
      * [Week 2](https://github.com/lorenzo2897/vscode-ipe/wiki/Week-2-Team-Meeting-Minutes)
      * [Week 3](https://github.com/lorenzo2897/vscode-ipe/wiki/Week-3-Team-Meeting-Minutes)
      * [Week 4](https://github.com/lorenzo2897/vscode-ipe/wiki/Week-4-Team-Meeting-Minutes)
-     * [Week 5 - RAJ](https://github.com/lorenzo2897/vscode-ipe/wiki/Week-5-Team-Meeting-Minutes)
-     * [Week 6 - RAJ](https://github.com/lorenzo2897/vscode-ipe/wiki/Week-6-Team-Meeting-Minutes)
-     * [Week 7 - RAJ](https://github.com/lorenzo2897/vscode-ipe/wiki/Week-7-Team-Meeting-Minutes)
+     * [Week 5](https://github.com/lorenzo2897/vscode-ipe/wiki/Week-5-Team-Meeting-Minutes)
+     * [Week 6](https://github.com/lorenzo2897/vscode-ipe/wiki/Week-6-Team-Meeting-Minutes)
+     * [Week 7](https://github.com/lorenzo2897/vscode-ipe/wiki/Week-7-Team-Meeting-Minutes)
      * [Week 8](https://github.com/lorenzo2897/vscode-ipe/wiki/Week-8-Team-Meeting-Minutes)
    * _Summaries from Client Meetings_
      * [Client Meeting 1](https://github.com/lorenzo2897/vscode-ipe/wiki/Client-Meeting-1) 
