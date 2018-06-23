@@ -36,4 +36,63 @@ Proper operation can be seen through key stages in a demonstration video linked 
 * Re-Order Imported Jupyter Cells
 * Export Modified Cells back to Jupyter
 
+# Unit tests 
+
+## Front-end
+
+### AnsiColorizePipe
+* Does not modify string
+* Does not modify plain text
+* Renders foreground colors
+* Renders multi-attribute sequences
+### CardComponent
+* Card component should be created
+* OnMove emitter should output inputted string when function is called
+* Selecting card should emit true via onSelect event emitter
+* When select button is clicked select function should be called
+* When delete is clicked onDelete event emitter should emit
+* When clicking up should call move() with arguments "up"
+* When clicking down should call move() with arguments "down"
+* When clicking editing title editing title property should change
+* Clicking collapse button should set ediing title to be false
+* After editing title, pressing enter should set editing title to false
+* After editing title, pressing esc should set editing title to false
+* When clicking accept button the title property should be false
+* When clicking card collapse button card.collapse property should change
+### CustomMarkdownComponent
+* Clicking startEdit should set editing markdown to true
+* Clicking cancel button should keep card source code
+* Clicking finished markdown button should set editing markdown to false and modifies source code
+### HighlightPipe
+* Highlights single character
+* Highlights single word
+* Highlights case-insensitive single character
+* Highlights case-insensitive multiple word
+* Highlights simple regex query
+* Highlights simple regex query with no flags
+* Highlights regex special characters
+### MathComponent
+* $ Characters should be replaced with space
+* Normal Characters should not be replaced
+### PreviewPipe
+* Case length = 0
+* Case length = 50
+* Case length = 51
+* Case length = 101
+* ### RegexService
+* Regex query should return null if search query is a normal string
+* Regex query should return null if search query is a normal string, even with slash at front
+* Regex query should return null if search query is a normal string, even with slash at end
+* Regex query should return regex expression if search query is enclosed /.../, with no flags
+* Regex query should return regex expression and flags if search query is enclosed /.../flags
+### ToolbarComponent
+* Toolbar component should be created
+* Filters should be initialized to all true at startup
+* EventEmitter emit given search query and filter state
+* Toolbar should contain text: plain text
+* Search input should bind to the searchQuery variable
+* Checkboxes should be intialized to be true once user has entered value in search
+* Checkboxes should be be linked to filterstate variable
+* Eventemitter should emit inputted search query once query has been inputted
+
 
