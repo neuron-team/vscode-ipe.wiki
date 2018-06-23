@@ -7,9 +7,6 @@ Developers must ask themselves how their code will support everyone in the food 
 
 Not considering these questions amounts to turning a blind eye to piracy. After all, not all information just "wants to be free."
 
-
-## Ethical dilemma No. 9: How much to give back to open source
-
 Everyone knows that open source is free. You don't pay anything and that's what makes it so wonderful and complex. But not everyone contemplates the ethical issues that come with using that free code. All of the open source packages come with licenses and you need to follow them.
 
 Some of the licenses don't require much sacrifice. Licenses like the Apache License or the MIT License require acknowledgement and that's about it. But other licenses, such as the GNU General Public License, ask you to share all your enhancements.
