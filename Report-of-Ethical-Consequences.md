@@ -1,19 +1,32 @@
 When developing software that is meant to fulfil the requirements of an industrial client and the needs of an end-user there are a few important ethical considerations to take in account. These considerations span from the onset of project development to final end user usage. 
 
 ## The Importance of Open Source Software
-A number of businesses depend on serving up content without paying those who create it. Some turn around and sell ads or even charge for access. These businesses often couldn't survive and couldn't price their material as attractively if they had to shoulder their fair share of the development costs. They develop elaborate rationalizations about "sharing" or "fair use" to cover up an ethically shaky decision.
+The term "open source" refers to something people can modify and share because its design is publicly accessible. Within the realm of software development, 'open source' is used to describe an open approach to creating software in which developers are enabled to inspect, adjust and enhance programs. Open source projects, embody and embrace principles of information sharing, collaborative development, rapid prototyping, transparency, meritocracy, and community participation.
 
-Developers must ask themselves how their code will support everyone in the food chain, from creators to consumers. Do the people creating the content want their work to be distributed this way? Are they happy to work for exposure or attention alone? Are they given a fair share of the revenue?
+There are advantages and disadvantages in developing open source software and its adoption really depends on who is creating the software, why they are creating it and for what purpose.
 
-Not considering these questions amounts to turning a blind eye to piracy. After all, not all information just "wants to be free."
+## Advantages
+1. In current ecosystem of new software releases there is virtually a free open-source version of software for every paid proprietary software system. This means that non-institutional everyday users have a choice of not paying for over-priced software. 
 
-Everyone knows that open source is free. You don't pay anything and that's what makes it so wonderful and complex. But not everyone contemplates the ethical issues that come with using that free code. All of the open source packages come with licenses and you need to follow them.
+2. Programs can continually evolve in real time as developers add to and modify them, meaning it can be better quality, more secure and less susceptible to bugs than proprietary systems, because there are many active users constantly weeding out problems.
 
-Some of the licenses don't require much sacrifice. Licenses like the Apache License or the MIT License require acknowledgement and that's about it. But other licenses, such as the GNU General Public License, ask you to share all your enhancements.
+3. Using open source software also means you are not locked into using a particular vendor’s propriety software which often restrict cross-compatibly with other software and devices. 
 
-Parsing open sources licenses can present ethical challenges. One manager from a big public company told me, "We don't distribute MySQL, so we don't owe anyone anything." He was keying on the clause, written decades ago, that tied the license's obligations to the act of redistributing software. The company used MySQL for its Web apps, so he felt it could take without giving back.
+4. You can modify and adapt open source software for your own requirements as long as their is community consensus, something that is not possible with proprietary systems.
 
-There are no simple ways to measure the ethical obligations, and many programmers have wasted many keystrokes arguing about what they mean. Still, the entire endeavor will grind to a halt if people stop giving. The good news is that it's often in everyone's best interest to contribute because everyone wants the software to remain compatible with their use of it.
+5. When you want to change a particular feature and there is no community consensus, then you can fork the software and adapt it to your liking. 
+
+## Disadvantages
+1. Because there is no need to create a commercial product that will generate revenue, open source software can tend to evolve more in line with developers’ wishes than meeting the needs of the end user.
+
+2. For the same reason, they can be less “user-friendly” and not as easy to use because less attention is paid to developing the user interface, as most early users are probably competent programmers. 
+
+3. There may also be less support available for when things go wrong, as open source software tends to rely on its community of users to respond to and fix problems, rather than a dedicated team that specializes in testing and fixing bugs. 
+ 
+4. Although the open source software itself is mostly free, there may still be some indirect costs and unintended costs such as law suits if companies infringe upon open source licences. 
+
+5. Although having an open system means that there are many people identifying bugs and fixing them, it also means that malicious users can potentially view it and exploit any vulnerabilities. This may be very harmful to users in the long-term.
+
 
 ## Collecting & Sharing User Data
 If you collect data, it's a safe bet that your organization will someday be caught between serving your customers and serving the government. Requests to deliver data to legal entities are becoming increasingly common, leaving more and more software and services organizations to contemplate to what extent they will betray their customers' privacy before the law. You can scrutinize these requests and even hire your own lawyers to contest whether they are truly lawful, but the reality is that the courts will be debating legalities long after your funding runs out.
