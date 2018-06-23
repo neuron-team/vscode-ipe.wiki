@@ -22,7 +22,7 @@
 #### The Extension Future
 * Microsoft will publish the extension under Microsoft license
 * Process is still in the early stage
-* There will be an internal discussion to build a plan or conduct a survey
+* There will be an internal discussion to build a plan or conduct aes survey
 * The extension will be promoted once released
 * They will create awareness for us of what has been achieved
 * The Microsoft team will be in touch about the extension
@@ -33,3 +33,4 @@
 * We talk over some personal feedbacks on Microsoft as a client, particularly on the project real impact/usefulness, and the progress including risks and decisions we encountered
 * For performance evaluation, we estimate the project working time to be roughly 150 hours per person
 * The Microsoft team will provide us feedback on the project by next week
+* Microsoft briefly discusses how the critical project can be a part of core products, and possible cloud/AI future for the company
