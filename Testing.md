@@ -1,5 +1,5 @@
 # Manual testing
-Proper operation can be seen through key stages in a demonstration video linked below. These stages have been tested manually. Currently there are 26 stages to confirm proper operation:
+Proper operation can be seen through key stages in a demonstration video linked below. These stages have been tested manually. Currently, there are 26 stages to confirm proper operation. These have been split into 5 main categories:
 
 ## Interface
 * Interactive Execution
