@@ -1,7 +1,7 @@
 ## Tuesday, 22 May 2018, 1pm
 
 ### Discussion
-* Established a timeline: 2 weeks left for product, 2 weeks for presentation
+* Established a timeline: 2 weeks left for product, 3 weeks for presentation
 * Continue the code reviews, push frequently, small branches, as this has been helping the quality of the code 
 * We need to start documenting code with doc comments, to be prepared for handover 
 * Improve unit and integration testing 
