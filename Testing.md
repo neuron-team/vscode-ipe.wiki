@@ -79,7 +79,7 @@ Proper operation can be seen through key stages in a demonstration video linked 
 * Case length = 50
 * Case length = 51
 * Case length = 101
-* ### RegexService
+### RegexService
 * Regex query should return null if search query is a normal string
 * Regex query should return null if search query is a normal string, even with slash at front
 * Regex query should return null if search query is a normal string, even with slash at end
