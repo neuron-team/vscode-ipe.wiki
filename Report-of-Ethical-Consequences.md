@@ -1,6 +1,8 @@
 When developing software that is meant to fulfil the requirements of an industrial client and the needs of an end-user there are a few important ethical considerations to take in account. These considerations span from the onset of project development to final end user usage. 
 
-## regulation of AI and data science – social impact automation
+## Socio-Economic Impacts of A.I
+Regulation of AI and data science – social impact automation
+using illegal data sets
 
 ## The Importance of Open Source Software
 The term "open source" refers to something people can modify and share because its design is publicly accessible. Within the realm of software development, 'open source' is used to describe an open approach to creating software in which developers are enabled to inspect, adjust and enhance programs. Open source projects, embody and embrace principles of information sharing, collaborative development, rapid prototyping, transparency, meritocracy, and community participation.
