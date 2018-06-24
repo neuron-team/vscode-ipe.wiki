@@ -1,4 +1,4 @@
-[![](images/projectTimeline.png)](images/projectTimeline.png)
+[![](images/timeline.png)](images/timeline.png)
 
 Major Changes to the Codebase
 
