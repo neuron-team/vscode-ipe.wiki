@@ -1,5 +1,4 @@
 # Weeks 3-4
-## Highlights
 
 * Following on from the last meeting, we met up again on Wednesday 16th May to attend a workshop held by Clare and Esther. We learnt about the specifics of the deliverables we are producing for the project: Leaflet, Poster, Hackbooth and Portfolio.
 
