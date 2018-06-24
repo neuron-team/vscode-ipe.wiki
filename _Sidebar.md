@@ -6,7 +6,7 @@
 * **Project Strategy**
    * [Design Specification](https://github.com/lorenzo2897/vscode-ipe/wiki/Design-Specification)
    * [Design Approach](https://github.com/lorenzo2897/vscode-ipe/wiki/Design-Approach)
-   * [Project Timeline - TEAM](https://github.com/lorenzo2897/vscode-ipe/wiki/Project-Timeline)
+   * [Project Timeline](https://github.com/lorenzo2897/vscode-ipe/wiki/Project-Timeline)
    * [Version History](https://github.com/lorenzo2897/vscode-ipe/releases)
    * [Testing](https://github.com/lorenzo2897/vscode-ipe/wiki/Testing)
 * **User Feedback**
