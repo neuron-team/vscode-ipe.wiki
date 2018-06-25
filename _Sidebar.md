@@ -39,7 +39,7 @@
      * [Progress Report 1](https://github.com/lorenzo2897/vscode-ipe/wiki/Progress-Report-1)
      * [Progress Report 2](https://github.com/lorenzo2897/vscode-ipe/wiki/Progress-Report-2)
      * [Progress Report 3](https://github.com/lorenzo2897/vscode-ipe/wiki/Progress-Report-3)
-     * [Progress Report 4 - TEAM](https://github.com/lorenzo2897/vscode-ipe/wiki/Progress-Report-4)
+     * [Progress Report 4](https://github.com/lorenzo2897/vscode-ipe/wiki/Progress-Report-4)
 * **Promotional Material**
    * [Leaflet](https://github.com/lorenzo2897/vscode-ipe/wiki/Leaflet)
    * [Hackbooth Poster](https://github.com/lorenzo2897/vscode-ipe/wiki/Hackbooth-Poster)
