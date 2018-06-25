@@ -13,4 +13,4 @@ Throughout the lifetime of Neuron there will be a stream of stable releases, so 
 The sustainable development of version in the future relies upon talented and dedicated developers who ensure the needs of the users are always the prime driving force behind updates. The developers should adhere to good practices, such as using framework, consistent version control and thorough documentation. A development strategy should also be adhered to such as agile development and the scrum Methodology in particular. which Could consist of scrum master that manages merge conflicts and a sprint period such as 2 weeks in order to
 achieve constant stable releases. Include agile below. 
 
-Since our development team has 7 developers, waterfall development suited us more but for smaller teams agile would usually be more appropriate.
+Since our development team has 7 developers, waterfall development suited us more but for smaller teams agile would usually be more appropriate. A handover report has been created to help new developers on their journey to keep advancing the capabilities of neuron
