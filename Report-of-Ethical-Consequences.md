@@ -1,9 +1,5 @@
 When developing software that is meant to fulfil the requirements of an industrial client and the needs of an end-user there are a few important ethical considerations to take in account. These considerations span from the onset of project development to final end user usage. 
 
-## Socio-Economic Impacts of A.I
-Regulation of AI and data science – social impact automation
-using illegal data sets
-
 ## The Importance of Open Source Software
 The term "open source" refers to something people can modify and share because its design is publicly accessible. Within the realm of software development, 'open source' is used to describe an open approach to creating software in which developers are enabled to inspect, adjust and enhance programs. Open source projects, embody and embrace principles of information sharing, collaborative development, rapid prototyping, transparency, meritocracy, and community participation.
 
@@ -42,4 +38,11 @@ Throughout the duration of the project, thorough testing on both the front-end a
 
 Any installation tasks such as installing Jupyter, new libraries or dependencies require direct permission from the user, else they will not be installed. Furthermore, if a new developer wishes to contribute to the project they will require permission and their track record will be screened from the original authors before they are added as a contributor. Code reviews will still take place for new contributors as well.
 
-The team takes software security very seriously and thus the above strategies have been implemented to ensure that the protection of the user and their data are as safe as possible and that it is one of our upmost concerns. 
+The team takes software security very seriously and thus the above strategies have been implemented to ensure that the protection of the user and their data are as safe as possible and that it is one of our upmost concerns.
+
+## Socio-Economic Impacts of A.I
+There is a responsibility on behalf of the users of Neuron, as they are likely to be data scientists who are academics or working for large companies and consultancies. They are responsible for the use of users data so that itʼs is not used for malicious activities. Also using data sets which contain user data that was not obtained with the express permission of the users. 
+Itʼs is the prerogative of those that  develop products or algorithms to do so in way that aides in humanities progression and not its dissemination. If work is published on any public forum such that it  infringes upon data privacy laws, they should be reported to the publishing site and the relevant regulators or authorities. 
+The advance of A.I technologies should also be closely monitored and many have advocated for the potential regulation of the industry as rogue A.I programs could potentially have unintended social and economic impacts. The human impact of A.I in terms of the  automation of many industries, can lead to the loss of many blue and white collar jobs, therefore this is an important consideration that data scientists should take into account. 
+
+We kindly ask developers using neuron to always keep these considerations in mind, especially when embarking on new AI project, in order to ensure they fully understand the ramifications of the products that they release. 
