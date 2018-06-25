@@ -17,7 +17,7 @@
 * **Social Responsibility**
    * [Report of Ethical Consequences - TEAM](https://github.com/lorenzo2897/vscode-ipe/wiki/Report-of-Ethical-Consequences) 
    * [Sustainability Report - RAJ](https://github.com/lorenzo2897/vscode-ipe/wiki/Sustainability-Report)
-* [**Handover Report** - TEAM](https://github.com/lorenzo2897/vscode-ipe/wiki/Handover-Report)
+* [**Handover Report**](https://github.com/lorenzo2897/vscode-ipe/wiki/Handover-Report)
 * [**Conclusions & Future Work** - TEAM](https://github.com/lorenzo2897/vscode-ipe/wiki/Conclusions-&-Future-Work)
 * **Meetings**
    * _Team Meeting Minutes_
