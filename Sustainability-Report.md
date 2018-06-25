@@ -10,3 +10,7 @@ When Microsoft take Neuron under their wing they will be following their sustain
 Throughout the lifetime of Neuron there will be a stream of stable releases, so users can choose which version they like the most and developers can customize this to their liking.  The software structure of Neuron is loosely coupled to the DOM so if vs code editor is updated then the team doesn’t have to do much to re-integrate the software. The speed at which developers must respond to a vs code update should be quick. Luckily, Microsoft will know what updates they are releasing in advance, thus Neuron should be readily compatible before a public software update of Vs code.  
 
 ## Handover
+The sustainable development of version in the future relies upon talented and dedicated developers who ensure the needs of the users are always the prime driving force behind updates. The developers should adhere to good practices, such as using framework, consistent version control and thorough documentation. A development strategy should also be adhered to such as agile development and the scrum Methodology in particular. which Could consist of scrum master that manages merge conflicts and a sprint period such as 2 weeks in order to
+achieve constant stable releases. Include agile below. 
+
+Since our development team has 7 developers, waterfall development suited us more but for smaller teams agile would usually be more appropriate.
