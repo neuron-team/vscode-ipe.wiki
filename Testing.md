@@ -111,7 +111,7 @@ Backend tests were achieved through running a special instance of VS Code, the `
 
 These unit tests utilize the mocha framework in conjunction with the VS Code API.
 
-These tests follows the official testing guide from Microsoft VS code, which can be found here [VS Code Testing](https://code.visualstudio.com/docs/extensions/testing-extensions).
+These tests follow the official testing guide from Microsoft VS code, which can be found here [VS Code Testing](https://code.visualstudio.com/docs/extensions/testing-extensions).
 
 ### CardManager Tests
 * Adding card to cards array works - addCard()
