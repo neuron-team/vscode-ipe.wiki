@@ -14,9 +14,9 @@
   * [User Survey Results](https://github.com/lorenzo2897/vscode-ipe/wiki/User-Survey-Results) 
   * [User Suggestions](https://github.com/lorenzo2897/vscode-ipe/wiki/User-Suggestions)
   * [User Reviews](https://github.com/lorenzo2897/vscode-ipe/wiki/User-Reviews)
-* **Social Responsibility**
-   * [Report of Ethical Consequences - TEAM](https://github.com/lorenzo2897/vscode-ipe/wiki/Report-of-Ethical-Consequences) 
-   * [Sustainability Report - RAJ](https://github.com/lorenzo2897/vscode-ipe/wiki/Sustainability-Report)
+* **Social Responsibility - TEAM**
+   * [Report of Ethical Consequences](https://github.com/lorenzo2897/vscode-ipe/wiki/Report-of-Ethical-Consequences) 
+   * [Sustainability Report](https://github.com/lorenzo2897/vscode-ipe/wiki/Sustainability-Report)
 * [**Handover Report**](https://github.com/lorenzo2897/vscode-ipe/wiki/Handover-Report)
 * [**Conclusions & Future Work** - TEAM](https://github.com/lorenzo2897/vscode-ipe/wiki/Conclusions-&-Future-Work)
 * **Meetings**
