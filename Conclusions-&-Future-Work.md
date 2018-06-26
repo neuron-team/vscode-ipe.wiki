@@ -10,7 +10,7 @@ implemented: neuron was built as a language-agnostic
 extension, such that new languages can be easily added in the
 future. One example would be integrating the C# kernel which was a project taken on by another Imperial group. Appropriate modifications to the back-end would enable neuron to support the C# language, as the front-end side remains a separate modular part of the project.
 
-Publish on Visual Studio Code Extension Marketplace.
+This extension was envisioned to be an open sourced project, with intentions to publish to the Microsoft Visual Studio Marketplace for all users to access.
 
 
 
