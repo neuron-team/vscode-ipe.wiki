@@ -1,6 +1,6 @@
 ## Conclusion
 
-The hack booth was a great success. Many target users tried neuron and gave their feedback - these are now included under the issues tab. In terms of development, the team worked with incredible efficiency - with over 400 commits and almost 100 issues resolved within the given time-frame.
+The hack booth was a great success. Many target users tried neuron and gave their feedback - these are now included under the issues tab. In terms of development, the team worked with incredible efficiency - with over **400 commits** and almost **100 issues** resolved within the given time-frame.
 
 
 ## Future Work
