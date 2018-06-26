@@ -24,7 +24,7 @@ There are an estimated 3 million data scientists in the world today and the dem
 **Client & End-User**  
 Microsoft identifies as a ‘developer tools company‘. It currently has a 13% market share in the global cloud computing industry and is the fastest growing company in that sector. 
 
-Their recent commitment in being ‘all-in’ on open-source software has propelled their presence in developer and professional networks, meaning that they can reach a vast number of end-users, especially data scientists. 
+Their recent commitment in being ‘all-in’ on open-source software via the acquisitions of GitHub and LinkedIn, has propelled their presence in developer and professional networks, meaning that they can reach a vast number of end-users, especially data scientists. 
 
 **Competiton**  
 The vast majority of data scientists use Python and R. Jupyter Notebook is currently the prime development choice among data scientists and provides a unique way to view and interact with code written in these languages.
