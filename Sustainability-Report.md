@@ -1,7 +1,8 @@
 As the development of neuron evolves beyond the boundaries of a Third Year Group Project, preparations have been made to ensure the sustainability and quality of the application in years to come. The manner in which neuron is developed in the future is an important issue which has been carefully thought out by the team. 
 
 ## Environmental Considerations
-When Data Scientists carry out training using their machine learning algorithms, processes such as cross-validation on very large data sets can sometimes run for very long periods of time. This requires very large amounts of computational capacity over a prolonged period of time, which can consume substantial amounts of electricity.   
+When Data Scientists carry out training using their machine learning algorithms, processes such as cross-validation on very large data sets can sometimes run for very long periods of time. This requires very large amounts of computational capacity over a prolonged period of time, which can consume substantial amounts of electricity.  
+ 
 The vast majority of researchers and companies carry out training algorithms on remote notebooks, which run on external servers that use GPU’s or specialized ASIC’s. neuron provides the functionality to run a remote notebook on an external device. Popular providers of cloud servers such as Microsoft Azure and Amazon Web Service have been creating sustainable carbon-neutral server solutions that run on combined solar power and battery storage. Recently, Microsoft created a data centre that was cooled by ocean water surrounding it, so electricity is not used for fan cooling. This collective push as an industry to create sustainable server solutions, ensures that experts in the Data Science industry can control their carbon footprint and reduce the negative environmental impacts caused by their activities.  
 
 ## Future development
