@@ -44,12 +44,12 @@ Although the Angular framework is used to perform the frontend functions, the st
 
 ### Compatibility
 
-The styling adapts to the user's VS Code colour theme to allow optimal readability and good contrast. This ensures the extension is uniform with the rest of VS code. The icons and button styles and colours were chosen to integrate with the design model of VS Code. The Output Pane is designed to dynamically adjust to  different screen sizes. Furthermore the user accessibility is aided though the presence of tooltips on hovers. 
+The styling adapts to the user's VS Code colour theme to allow optimal readability and good contrast. This ensures the extension is uniform with the rest of VS code. The icon and button styles and colours were chosen to integrate with the design model of VS Code. The Output Pane is designed to dynamically adjust to different screen sizes. Furthermore, the user accessibility is aided though the presence of tooltips on hovers. 
 
 
 ### Design Changes
 
-The look of the cards has changed considerable over time. Changes were tested internally within the team and then after internal feedback had been taken into account, we looked for community feedback.
+The look of the cards has changed considerably over time. Changes were tested internally within the team, and then after the internal feedback had been taken into account, we looked for community feedback.
 
 #### Original
 ![Original Card](images/screenshots/cardv1.png)  
@@ -57,7 +57,7 @@ First Version of the card was very basic.
 
 #### Different Design Style
 ![New Design Style](images/screenshots/cardv2.png)  
-Tested a different design to look more "native" to VS Code. The design moved away from the card approach, however users found it hard to distinguish between blocks.
+A different design was tested to look more "native" to VS Code. The design moved away from the card approach, however users found it hard to distinguish between blocks.
 
 #### Final
 ![Final Card Design](images/screenshots/cardFinal.png)  
@@ -70,10 +70,9 @@ This was originally implemented as buttons on cards; however, users found themse
 When used, the interface is turned into ‘Select Mode’ which disables all card functions, preventing accidental edits.
  
 ### Sorting
-In an early build, the user was able to sort cards by time or alphabetical order. However, after the search and filter were implemented this feature was hardly used, so it was removed to streamline the interface.
+In an early build, the user was able to sort cards by time or alphabetical order. However, after the search and filter were implemented, this feature was hardly used so it was removed to streamline the interface.
 
 ### Executing Code
 After receiving feedback from one of the surveys, it was found that a large percentage of people wanted to execute code using different methods. As a result, a command and a right-click dropdown menu were added. This enables the user to run their code however they want, meeting the needs of 95% of the survey group. 
-
 
 
