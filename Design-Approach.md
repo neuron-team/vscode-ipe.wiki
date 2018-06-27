@@ -8,7 +8,7 @@ Once a basic implementation of the project was completed, issues were generated 
 
 [Link to issues with assignments and description](https://github.com/lorenzo2897/vscode-ipe/issues?utf8=%E2%9C%93&q=)
 
-Furthermore, Weekly team and client meetings were held with Microsoft. A constant communication channel with the team was provided through dedicated Slack channels and emails. Fortnightly progress reports were sent to the Imperial supervisor as well as the Microsoft team.
+Furthermore, weekly team and client meetings were held with Microsoft. A constant communication channel with the team was provided through dedicated Slack channels and emails. Fortnightly progress reports were sent to the Imperial supervisor as well as the Microsoft team.
 
 
 
@@ -30,17 +30,17 @@ Github was the tool of choice for source control. Git easily allowed the team to
 
 ## User Interaction Model
 
-The user interaction model adopted aimed to limit complexity. This was achieved by hiding most of the environment setup and complications from the user, allowing a seamless experience. The user can concentrate on the coding and does not have to worry about code execution and missing dependencies. The extensions tries to ease the development by providing auto installation of missing libraries as well as auto import of modules to facilitate iterative executions.
+The user interaction model adopted was aimed to limit complexity. This was achieved by hiding most of the environment setup and complications from the user, allowing a seamless experience. The user can concentrate on the coding and does not have to worry about code execution and missing dependencies. The extensions tries to ease the development by providing auto installation of missing libraries as well as auto import of modules to facilitate iterative executions.
 
 ## Expandability of the Extension
 
-The extension was developed in a language agnostic way in order to allow future expandability. The entirety of the backend and frontend codebase can be reused to add support to new kernels. Some language specific routines in the backend are necessary to support kernel switching and Jupyter export, however no more than a few dozens of code are necessary to support new kernels.
+The extension was developed in a language agnostic way in order to allow future expandability. The entirety of the backend and frontend codebase can be reused to add support to new kernels. Some language specific routines in the backend are necessary to support kernel switching and Jupyter export, however no more than a few dozens lines of code are necessary to support new kernels.
 
 ## Frontend Styling
 
 ### HTML and CSS
 
-Although the Angular framework is used to perform the frontend functions the styling is done entirely in HTML and CSS. The first stage of styling to get the basic styling classes and property for the elements down. This meant that to adjust the style of any element these property values would just need to be adjusted and tweaks, no new markup would be needed. This allowed the styling to be changed quickly so that many different stylings could be evaluated in a short space of time.
+Although the Angular framework is used to perform the frontend functions, the styling is done entirely in HTML and CSS. The first stage of styling was to get the basic styling classes and property for the elements down. This meant that to adjust the style of any element, these property values would just need to be adjusted and tweaks, no new markup would be needed. This allowed the styling to be changed quickly so that many different stylings could be evaluated in a short space of time.
 
 ### Compatibility
 
@@ -49,7 +49,7 @@ The styling adapts to the user's VS Code colour theme to allow optimal readabili
 
 ### Design Changes
 
-The look of the cards has changed considerable over time. Changes were tested internally within the team and then after internal feedback had been taken into account we looked for community feedback.
+The look of the cards has changed considerable over time. Changes were tested internally within the team and then after internal feedback had been taken into account, we looked for community feedback.
 
 #### Original
 ![Original Card](images/screenshots/cardv1.png)  
@@ -57,7 +57,7 @@ First Version of the card was very basic.
 
 #### Different Design Style
 ![New Design Style](images/screenshots/cardv2.png)  
-Tested a different design to look more "native" to VS Code. The design moved away from the card approach however users found it hard to distinguish between blocks.
+Tested a different design to look more "native" to VS Code. The design moved away from the card approach, however users found it hard to distinguish between blocks.
 
 #### Final
 ![Final Card Design](images/screenshots/cardFinal.png)  
