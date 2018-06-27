@@ -21,9 +21,9 @@ Whenever a Python or R file is opened, there is button in the editor title bar t
 ![Toolbar](images/screenshots/toolbar.png)
 
 #### Search
-Allows the user to search card titles and code to find the relevant cards.
-Highlights the matching text
-Supports regular expressions
+Allows the user to search card titles and code to find the relevant cards.  
+- Highlights the matching text
+- Supports regular expressions
 
 #### Filters
 Allows the user to only display the cards that match the selection.
@@ -32,7 +32,7 @@ Allows the user to only display the cards that match the selection.
 * Errors
  
 #### Markdown
-Create custom markdown cards and edit within the extension.
+Create custom markdown cards and be able to edit them within the extension.
  
 #### Select
 Allows the user to manage multiple cards at a time, including deleting and exporting.
