@@ -1,6 +1,6 @@
 ## New Developer Guide
 
-We encourage new developers to read through the documentation to get a strong grasp of our technology stack and development strategy. The source code contains a full version history that spans from the onset to the close of the project and each release highlights new features that were added. To view an overview of the teams progression throughout the project, please have a look at the project timeline. New developers can refer to the documentation below to get up and running and contribute to the extension.
+We encourage new developers to read through the documentation to get a strong grasp of our technology stack and development strategy. The [source code](https://github.com/lorenzo2897/vscode-ipe) contains a full version history that spans from the onset to the close of the project and each [release](https://github.com/lorenzo2897/vscode-ipe/releases) highlights new features that were added. To view an overview of the teams progression throughout the project, please have a look at the [project timeline](https://github.com/lorenzo2897/vscode-ipe/wiki/Project-Timeline). New developers can refer to the documentation below to get up and running and contribute to the extension.
 
 ### Project structure
 * `package.json` - this is the manifest file in which we declare our extension and commands
