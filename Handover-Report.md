@@ -29,9 +29,9 @@ We encourage new developers to read through the documentation to get a strong gr
 * Find the outputs in `/out` and `/html`
 
 ### Testing
-
+From the root folder, run:
 * To run **backend** tests, execute `npm run test`
-* To run **frontend** tests, execute `cd src/frontend ng test`
+* To run **frontend** tests, execute `cd src/frontend && ng test`
 
 ### List of all build commands
 * `npm install` - Installs node dependencies.
