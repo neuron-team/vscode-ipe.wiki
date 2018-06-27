@@ -109,9 +109,9 @@ The Angular CLI has Jasmine Test Framework integrated for testing purposes, with
 
 Backend tests were achieved through running a special instance of VS Code, the `Extension Development Host`. The back end unit tests can also be referred to as integration test. This was because access to the full VS Code api was required, as the functionality go beyond unit tests that can run in isolation from a VS Code window.
 
-These unit tests utilize the mocha framework in conjunction with the VS Code API.
+These unit tests utilise the mocha framework in conjunction with the VS Code API.
 
-These tests follow the official testing guide from Microsoft VS code, which can be found here [VS Code Testing](https://code.visualstudio.com/docs/extensions/testing-extensions).
+The tests follow the official testing guide from Microsoft VS code, which can be found here [VS Code Testing](https://code.visualstudio.com/docs/extensions/testing-extensions).
 
 ### CardManager Tests
 * Adding card to cards array works - addCard()
@@ -141,4 +141,4 @@ These tests follow the official testing guide from Microsoft VS code, which can 
 * Checking interpret rich function application/vnd.plotly.v1+json
 
 ## Further improvement
-For software testing, there can and always will be more to do. As a group a consensus was reached to develop a balance between implementing new features to meet the client’s needs and enforcing existing code through tests. In the future it is more than likely more tests will be added to extend the code coverage.
+For software testing, there can and always will be more to do. As a group, the consensus was reached to develop a balance between implementing new features to meet the client’s needs and enforcing existing code through tests. In the future, it is more than likely that more tests will be added to extend the code coverage.
