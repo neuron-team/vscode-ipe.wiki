@@ -31,7 +31,7 @@ We encourage new developers to read through the documentation to get a strong gr
 ### Testing
 
 * To run **backend** tests, execute `npm run test`
-* To run **frontend** tests, execute `npm run test-frontend`
+* To run **frontend** tests, execute `cd src/frontend ng test`
 
 ### List of all build commands
 * `npm install` - Installs node dependencies.
