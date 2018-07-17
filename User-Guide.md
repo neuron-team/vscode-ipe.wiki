@@ -4,7 +4,7 @@ The User Guide for **neuron** is summarised succinctly in the Demonstration Vide
 ***
 [![Demonstration Video](https://j.gifs.com/9QzNzx.gif)](https://www.youtube.com/watch?v=amuV0z9eVg4)
 ***
-In it, the user is taken step by step on how to use the following features:
+This video demonstrates the following features:
 
 * **Interface**
   * Interactive Execution
